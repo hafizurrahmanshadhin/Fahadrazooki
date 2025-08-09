@@ -1,0 +1,40 @@
+.accessories {
+  padding: 80px 0;
+}
+
+.accessories-section-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.accessories-items-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.accessories-item {
+  display: flex;
+  padding: 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  border-radius: 10px;
+  background: #f8f8f8;
+}
+
+.accessories-item img {
+  width: 100%;
+  height: 294px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.accessories-item h3 {
+  color: #05164d;
+  text-align: center;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 36px */
+}

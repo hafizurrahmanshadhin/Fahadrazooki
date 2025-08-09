@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1 , maximum-scale=1"
+    />
+    <title>Saved Prescription</title>
+
+    <!-- ==== All Css Links ==== -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/plugins/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/aos.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.theme.default.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/magnific-popup.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/nice-select.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/plugins/all.min.css" />
+    <link rel="stylesheet" href="./assets/css/plugins/fontawesome.min.css" />
+
+    <!-- All custom CSS Links -->
+    <link rel="stylesheet" type="text/css" href="./assets/css/common.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/home.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/eyeglass.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/user-dashboard.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="navbar-wrapper my-container">
+          <div class="logo">
+            <img src="./assets/images/logo.png" alt="Logo" />
+          </div>
+          <ul class="nav-links">
+            <li><a href="./index.html" class="active">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li>
+              <div class="dropdown-container">
+                <button class="dropdown-button">Shop</button>
+                <div class="dropdown-menu">
+                  <a href="./eyeglass.html">Eyeglass</a>
+                  <a href="./sunglass.html">Sunglass</a>
+                  <a href="./contact-lense.html">Contact Lenses</a>
+                </div>
+              </div>
+            </li>
+            <li><a href="./accessories.html">Accessories</a></li>
+            <li><a href="./subscription-summary.html">Subscription</a></li>
+            <li><a href="#">Brand</a></li>
+            <li><a href="./appointment.html">Appointment</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+
+          <div class="search-cart">
+            <div class="search-bar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15494)">
+                  <path
+                    d="M11.6667 11.6667L14.6667 14.6667"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13.3333 7.33331C13.3333 4.01961 10.6471 1.33331 7.33334 1.33331C4.01964 1.33331 1.33334 4.01961 1.33334 7.33331C1.33334 10.647 4.01964 13.3333 7.33334 13.3333C10.6471 13.3333 13.3333 10.647 13.3333 7.33331Z"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15494">
+                    <rect width="16" height="16" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              <input type="text" placeholder="I'm Searching For..." />
+            </div>
+            <span class="icon"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="21"
+                height="22"
+                viewBox="0 0 21 22"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15499)">
+                  <path
+                    d="M10.5 19.1833C10.201 19.1833 9.9128 19.075 9.68816 18.8782C8.83979 18.1364 8.0219 17.4393 7.30027 16.8244L7.29658 16.8212C5.18092 15.0183 3.35396 13.4613 2.08281 11.9275C0.661868 10.213 0 8.58718 0 6.81116C0 5.08564 0.59169 3.4937 1.66593 2.32845C2.753 1.14942 4.24462 0.500061 5.86649 0.500061C7.07871 0.500061 8.18884 0.88331 9.16603 1.63906C9.65916 2.02051 10.1061 2.48739 10.5 3.03195C10.8939 2.48739 11.3408 2.02051 11.8341 1.63906C12.8113 0.88331 13.9214 0.500061 15.1336 0.500061C16.7553 0.500061 18.2471 1.14942 19.3342 2.32845C20.4084 3.4937 21 5.08564 21 6.81116C21 8.58714 20.3383 10.2129 18.9173 11.9274C17.6461 13.4613 15.8193 15.0181 13.704 16.8209C12.9811 17.4368 12.1619 18.135 11.3116 18.8786C11.0869 19.0751 10.7985 19.1834 10.5 19.1833ZM5.86649 1.7302C4.59231 1.7302 3.42176 2.23875 2.5702 3.16222C1.706 4.09967 1.22997 5.39551 1.22997 6.81116C1.22997 8.30487 1.78512 9.64074 3.02986 11.1427C4.23293 12.5944 6.02239 14.1193 8.09434 15.8851L8.09815 15.8883C8.82248 16.5056 9.64362 17.2054 10.4982 17.9527C11.3579 17.204 12.1803 16.503 12.9061 15.8847C14.9779 14.119 16.7672 12.5944 17.9703 11.1427C19.2148 9.64074 19.77 8.30487 19.77 6.81116C19.77 5.39547 19.294 4.09963 18.4298 3.16222C17.5784 2.23875 16.4077 1.7302 15.1336 1.7302C14.2002 1.7302 13.3432 2.02695 12.5865 2.61203C11.9121 3.13371 11.4424 3.79316 11.1669 4.25458C11.0253 4.49186 10.7761 4.63348 10.5 4.63348C10.2239 4.63348 9.97461 4.49186 9.83298 4.25458C9.55777 3.79316 9.08798 3.13371 8.41344 2.61203C7.65678 2.02695 6.79976 1.7302 5.86649 1.7302Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15499">
+                    <rect
+                      width="21"
+                      height="21"
+                      fill="white"
+                      transform="translate(0 0.5)"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+            </span>
+            <span class="icon">
+              <a href="./my-cart.html">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22px"
+                height="22px"
+                viewBox="0 0 576 512"
+                fill="white"
+              >
+                <path
+                  d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"
+                />
+              </svg>
+            </a>
+            </span>
+            <span
+              class="icon"
+              data-bs-toggle="modal"
+              data-bs-target="#notificationModal"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M2.52992 14.7696C2.31727 16.1636 3.268 17.1312 4.43205 17.6134C8.89481 19.4622 15.1052 19.4622 19.5679 17.6134C20.732 17.1312 21.6827 16.1636 21.4701 14.7696C21.3394 13.9129 20.6932 13.1995 20.2144 12.5029C19.5873 11.5793 19.525 10.5718 19.5249 9.5C19.5249 5.35786 16.1559 2 12 2C7.84413 2 4.47513 5.35786 4.47513 9.5C4.47503 10.5718 4.41272 11.5793 3.78561 12.5029C3.30684 13.1995 2.66061 13.9129 2.52992 14.7696Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 19C8.45849 20.7252 10.0755 22 12 22C13.9245 22 15.5415 20.7252 16 19"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="icon">
+              <a href="./signIn.html">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="24"
+                viewBox="0 0 22 24"
+                fill="none"
+              >
+                <path
+                  d="M2.75 22H19.25C19.25 17.5817 15.5564 14 11 14C6.44365 14 2.75 17.5817 2.75 22Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M15.125 6.5C15.125 8.98528 13.2782 11 11 11C8.72183 11 6.875 8.98528 6.875 6.5C6.875 4.01472 8.72183 2 11 2C13.2782 2 15.125 4.01472 15.125 6.5Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </a>
+            </span>
+            <div class="dropdown">
+              <button class="btn btn-secondary dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                  <img src="https://flagcdn.com/16x12/us.png" alt="English" class="flag-icon"> English
+              </button>
+              <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                  <li>
+                      <a class="dropdown-item" href="#" data-lang="en">
+                          <img src="https://flagcdn.com/16x12/us.png" alt="English" class="flag-icon"> English
+                      </a>
+                  </li>
+                  <li>
+                      <a class="dropdown-item" href="#" data-lang="sv">
+                          <img src="https://flagcdn.com/16x12/se.png" alt="Swedish" class="flag-icon"> Swedish
+                      </a>
+                  </li>
+              </ul>
+          </div>
+          </div>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <aside class="mobile-nav">
+      <ul>
+        <li><a href="./index.html" class="active">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./eyeglass.html">Eyeglass</a></li>
+        <li><a href="./sunglass.html">Sunglass</a></li>
+        <li><a href="#">Contact Lenses</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Brand</a></li>
+        <li><a href="#">Appointment</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </aside>
+<main>
+    <section class="account-details-section mtb-80 my-container">
+        <div class="fr-div">
+          <h2 class="fr-heading text-start mb-3">Account</h2>
+          <div class="account-details-content-wrapper d-flex ">
+            <div class="menu-wrapper d-flex flex-column">
+              <a class="menu-wrapper-item"
+                href="./account-details.html">Account Details</a>
+              <a class="menu-wrapper-item"
+                href="./order.html">My Orders </a>
+              <a class="menu-wrapper-item"
+                href="./my-invoice.html">My Invoice</a>
+              <a class="menu-wrapper-item active"
+                href="./saved-prescroption.html">Saved Prescription</a>
+              <a class="menu-wrapper-item"
+                href="./address.html">Address</a>
+              <button class="menu-wrapper-item">Logout</button>
+            </div>
+            <div class="details-component details-component-2">
+              <div class="tm-nav-tab-container">
+                <!-- Tabs Navigation -->
+                <ul class="nav nav-tabs" id="contentTabs" role="tablist">
+                  <li class="nav-item tm-nav-item" role="presentation">
+                    <button class="nav-link active" id="image-tab" data-bs-toggle="tab" data-bs-target="#image" type="button" role="tab" aria-controls="image" aria-selected="true">Image</button>
+                  </li>
+                  <li class="nav-item tm-nav-item" role="presentation">
+                    <button class="nav-link" id="pdf-tab" data-bs-toggle="tab" data-bs-target="#pdf" type="button" role="tab" aria-controls="pdf" aria-selected="false">PDF</button>
+                  </li>
+                </ul>
+              
+                <!-- Tabs Content -->
+                <div class="tab-content" id="contentTabsContent">
+                  <!-- Image Tab Content -->
+                  <div class="tab-pane fade show active" id="image" role="tabpanel" aria-labelledby="image-tab">
+                    <div class="tm-tab-item-wrapper">
+                      <!-- Image Card 1 -->
+                      <div class="tm-tab-card">
+                        <div class="tm-image-container">
+                          <a href="./assets/images/tab-image.png" class="popup-link">
+                            <img src="./assets/images/tab-image.png" alt="Image 1" class="img-fluid">
+                          </a>
+                          <div class="tm-image-overlay">
+                            <button class="preview-button" onclick="openPreview(this)">Preview</button>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Image Card 2 -->
+                      <div class="tm-tab-card">
+                        <div class="tm-image-container">
+                          <a href="./assets/images/tab-image.png" class="popup-link">
+                            <img src="./assets/images/tab-image.png" alt="Image 2" class="img-fluid">
+                          </a>
+                          <div class="tm-image-overlay">
+                            <button class="preview-button" onclick="openPreview(this)">Preview</button>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Image Card 3 -->
+                      <div class="tm-tab-card">
+                        <div class="tm-image-container">
+                          <a href="./assets/images/tab-image.png" class="popup-link">
+                            <img src="./assets/images/tab-image.png" alt="Image 1" class="img-fluid">
+                          </a>
+                          <div class="tm-image-overlay">
+                            <button class="preview-button" onclick="openPreview(this)">Preview</button>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Image Card 4 -->
+                      <div class="tm-tab-card">
+                        <div class="tm-image-container">
+                          <a href="./assets/images/tab-image.png" class="popup-link">
+                            <img src="./assets/images/tab-image.png" alt="Image 2" class="img-fluid">
+                          </a>
+                          <div class="tm-image-overlay">
+                            <button class="preview-button" onclick="openPreview(this)">Preview</button>
+                          </div>
+                        </div>
+                      </div>
+                    
+                    </div>
+                  </div>
+              
+                  <!-- PDF Tab Content -->
+                  <div class="tab-pane fade" id="pdf" role="tabpanel" aria-labelledby="pdf-tab">
+                    <div class="tm-pdf-wrapper">
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                      <div class="tm-pdf-item">
+                        <div class="tm-pdf-item-img-area">
+                          <img src="./assets/images/pdf-img.png" alt="" srcset="">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                 
+            </div>
+          </div>
+        </div>
+      </section>
+</main>
+
+    <footer class="footer">
+      <div class="footer-container my-container">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img src="./assets/images/logo.png" alt="Freye Logo" />
+          </div>
+          <p>
+            Find the ideal blend of style and comfort with our collection of
+            eyewear glasses. From sleek, minimalist frames to bold, statement
+            designs, we have options to suit every look and lifestyle. Whether
+            you need prescription glasses,
+          </p>
+          <div class="social-media">
+            <p>Follow Us:</p>
+            <div class="social-media-icons-wrapper">
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                >
+                  <path
+                    d="M8.2875 11.2125L6.9 12.6C6.6075 12.8925 6.1425 12.8925 5.8425 12.6075C5.76 12.525 5.6775 12.45 5.595 12.3675C4.8225 11.5875 4.125 10.77 3.5025 9.915C2.8875 9.06 2.3925 8.205 2.0325 7.3575C1.68 6.5025 1.5 5.685 1.5 4.905C1.5 4.395 1.59 3.9075 1.77 3.4575C1.95 3 2.235 2.58 2.6325 2.205C3.1125 1.7325 3.6375 1.5 4.1925 1.5C4.4025 1.5 4.6125 1.545 4.8 1.635C4.995 1.725 5.1675 1.86 5.3025 2.055L7.0425 4.5075C7.1775 4.695 7.275 4.8675 7.3425 5.0325C7.41 5.19 7.4475 5.3475 7.4475 5.49C7.4475 5.67 7.395 5.85 7.29 6.0225C7.1925 6.195 7.05 6.375 6.87 6.555L6.3 7.1475C6.2175 7.23 6.18 7.3275 6.18 7.4475C6.18 7.5075 6.1875 7.56 6.2025 7.62C6.225 7.68 6.2475 7.725 6.2625 7.77C6.3975 8.0175 6.63 8.34 6.96 8.73C7.2975 9.12 7.6575 9.5175 8.0475 9.915C8.1225 9.99 8.205 10.065 8.28 10.14C8.58 10.4325 8.5875 10.9125 8.2875 11.2125Z"
+                  />
+                  <path
+                    d="M16.4775 13.7473C16.4775 13.9573 16.44 14.1748 16.365 14.3848C16.3425 14.4448 16.32 14.5048 16.29 14.5648C16.1625 14.8348 15.9975 15.0898 15.78 15.3298C15.4125 15.7348 15.0075 16.0273 14.55 16.2148C14.5425 16.2148 14.535 16.2223 14.5275 16.2223C14.085 16.4023 13.605 16.4998 13.0875 16.4998C12.3225 16.4998 11.505 16.3198 10.6425 15.9523C9.77995 15.5848 8.91745 15.0898 8.06245 14.4673C7.76995 14.2498 7.47745 14.0323 7.19995 13.7998L9.65245 11.3473C9.86245 11.5048 10.05 11.6248 10.2075 11.7073C10.245 11.7223 10.29 11.7448 10.3425 11.7673C10.4025 11.7898 10.4625 11.7973 10.53 11.7973C10.6575 11.7973 10.755 11.7523 10.8375 11.6698L11.4075 11.1073C11.595 10.9198 11.775 10.7773 11.9475 10.6873C12.12 10.5823 12.2925 10.5298 12.48 10.5298C12.6225 10.5298 12.7725 10.5598 12.9375 10.6273C13.1025 10.6948 13.275 10.7923 13.4625 10.9198L15.945 12.6823C16.14 12.8173 16.275 12.9748 16.3575 13.1623C16.4325 13.3498 16.4775 13.5373 16.4775 13.7473Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                >
+                  <path
+                    d="M4.34227 2.17562C4.34227 3.37718 3.37022 4.35124 2.17113 4.35124C0.97205 4.35124 0 3.37718 0 2.17562C0 0.974058 0.97205 0 2.17113 0C3.37022 0 4.34227 0.974058 4.34227 2.17562Z"
+                  />
+                  <path d="M0.296907 5.95041H4.00825V18H0.296907V5.95041Z" />
+                  <path
+                    d="M9.98351 5.95041H6.27217V18H9.98351C9.98351 18 9.98351 14.2066 9.98351 11.8348C9.98351 10.4112 10.4372 8.9814 12.2474 8.9814C14.2932 8.9814 14.2809 10.8444 14.2714 12.2877C14.2589 14.1743 14.2887 16.0995 14.2887 18H18V11.6405C17.9686 7.57977 16.981 5.70868 13.732 5.70868C11.8025 5.70868 10.6065 6.64722 9.98351 7.49635V5.95041Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="18"
+                  viewBox="0 0 10 18"
+                >
+                  <path
+                    d="M8.60953 8.50261L9.04006 5.76699H6.34672V3.99253C6.34672 3.24395 6.72227 2.51382 7.92861 2.51382H9.15388V0.184839C9.15388 0.184839 8.04239 0 6.98022 0C4.76108 0 3.31196 1.3105 3.31196 3.682V5.76699H0.846191V8.50261H3.31196V18H6.34672V8.50261H8.60953Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="18"
+                  viewBox="0 0 20 18"
+                >
+                  <g clip-path="url(#clip0_13091_2404)">
+                    <path
+                      d="M15.72 0H18.76L12.12 7.64L19.96 18H13.8L9.00004 11.72L3.48004 18H0.440039L7.56004 9.84L0.0400391 0H6.36004L10.72 5.76L15.72 0ZM14.64 16.16H16.32L5.44004 1.72H3.60004L14.64 16.16Z"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_13091_2404">
+                      <rect
+                        width="19.92"
+                        height="18"
+                        transform="translate(0.0400391)"
+                      />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section newsletter">
+          <h3>Newsletter Signup</h3>
+          <p>Get the inside scoop on new frames, events, and more</p>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Email address" />
+            <button type="button">Sent</button>
+          </div>
+          <div class="payment-methods">
+            <p>We Accept:</p>
+            <img src="./assets/images/cards.png" alt="cards image" />
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom my-container">
+        <p>©2024 All rights reserved. Made by <a href="#">FREYE.COM</a></p>
+      </div>
+    </footer>
+
+    <!-- notification modal start -->
+    <div
+      class="modal fade"
+      id="notificationModal"
+      tabindex="-1"
+      aria-labelledby="notificationModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="notificationModalLabel">
+              Notification
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="notification-content">
+              <div class="notification-item unread">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+                <span class="read-indicator"></span>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- notification modal end -->
+
+    
+    <!-- ==== All Js Links ==== -->
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+
+   
+    <!-- Marquee Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery.marquee@1.6.0/jquery.marquee.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script>
+      $(document).ready(function() {
+        // Initialize Magnific Popup
+        $('.popup-link').magnificPopup({
+          type: 'image',
+          closeOnContentClick: true,
+          mainClass: 'mfp-img-mobile',
+          image: {
+            verticalFit: true
+          }
+        });
+      });
+    
+      // JavaScript function to trigger the popup link when the preview button is clicked
+      function openPreview(button) {
+        $(button).closest('.tm-image-container').find('.popup-link').click();
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Selector</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .flag-icon {
+            width: 24px;
+            height: 16px;
+            margin-right: 8px;
+        }
+        .dropdown-item img {
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="https://flagcdn.com/16x12/us.png" alt="English" class="flag-icon"> English
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                <li>
+                    <a class="dropdown-item" href="#" data-lang="en">
+                        <img src="https://flagcdn.com/16x12/us.png" alt="English" class="flag-icon"> English
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#" data-lang="sv">
+                        <img src="https://flagcdn.com/16x12/se.png" alt="Swedish" class="flag-icon"> Swedish
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const languageDropdown = document.getElementById('languageDropdown');
+        const dropdownItems = document.querySelectorAll('.dropdown-item');
+
+        dropdownItems.forEach(item => {
+            item.addEventListener('click', function (e) {
+                e.preventDefault();
+                const selectedLang = this.getAttribute('data-lang');
+                const flagIcon = this.querySelector('img').src;
+                const languageText = this.textContent.trim();
+
+                // Update button with the selected language and flag
+                languageDropdown.innerHTML = `<img src="${flagIcon}" alt="${languageText}" class="flag-icon"> ${languageText}`;
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1147 @@
+/* Media Queries for Responsiveness */
+
+@media (max-width: 1590px) {
+  /* footer starts */
+  .footer {
+    padding: 50px 0px 40px 0;
+  }
+
+  .footer-about {
+    gap: 20px;
+  }
+
+  .footer-section:nth-child(1) {
+    flex: 0 0 500px;
+  }
+
+  .footer-section:nth-child(5) {
+    flex: 0 0 auto;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer-about p {
+    font-size: 15px;
+  }
+
+  .footer-section h3 {
+    font-size: 18px;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 15px;
+  }
+  /* footer ends */
+}
+
+@media (max-width: 1550px) {
+  .nav-links {
+    gap: 20px;
+  }
+
+  .home-category-dropdown-btn,
+  .nav-links a,
+  .nav-links .dropdown-button {
+    font-size: 15px !important;
+  }
+
+  .search-cart .dropdown {
+    display: none;
+  }
+}
+
+@media (max-width: 1300px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+@media (max-width: 1200px) {
+  .accordion-wrapper {
+    max-width: 920px;
+    margin-top: 30px;
+  }
+
+  .accordion-body {
+    font-size: 15px;
+    line-height: 25px;
+    padding: 0 20px 20px 20px;
+  }
+
+  .accordion-button {
+    font-size: 17px;
+    line-height: 28px;
+    padding: 24px;
+  }
+
+  .testimonials-section {
+    padding: 0px 0px 50px;
+  }
+
+  .testimonial-content {
+    padding: 30px;
+  }
+
+  .testimonial-content p {
+    font-size: 17px;
+    line-height: 30px;
+  }
+
+  .author-info h4 {
+    font-size: 17px;
+  }
+
+  .author-info p {
+    font-size: 17px;
+  }
+
+  .about-us-wrapper {
+    gap: 20px;
+  }
+
+  .get-our-app-wrapper {
+    gap: 30px;
+  }
+
+  .get-our-app-left h2 {
+    font-size: 40px;
+    line-height: 60px;
+  }
+
+  .get-our-app-left p {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .get-our-app-right {
+    max-width: 600px;
+  }
+
+  .get-our-app-right img {
+    max-width: 400px;
+  }
+  .download-app img {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 1024px) {
+  /* about us starts */
+  .accordion-wrapper {
+    max-width: 800px;
+    margin-top: 30px;
+  }
+
+  .accordion-body {
+    font-size: 15px;
+    line-height: 24px;
+    padding: 0 18px 18px 18px;
+  }
+
+  .accordion-button {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .testimonials-section {
+    padding: 0px 0px 45px;
+  }
+
+  .testimonial-content {
+    padding: 36px;
+  }
+
+  .testimonial-content p {
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .author-info h4 {
+    font-size: 16px;
+  }
+
+  .author-info p {
+    font-size: 16px;
+  }
+  .download-app img {
+    max-width: 140px;
+  }
+
+  .get-our-app-wrapper {
+    gap: 20px;
+  }
+
+  .get-our-app-left h2 {
+    font-size: 36px;
+    line-height: 48px;
+  }
+
+  .get-our-app-left p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .get-our-app-right {
+    max-width: 500px;
+  }
+
+  .get-our-app-right img {
+    max-width: 350px;
+  }
+  .about-us-wrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .about-us-left {
+    max-width: 100%;
+    min-width: 100%;
+    max-height: 450px;
+  }
+
+  .purpose-items-wrapper {
+    gap: 24px;
+  }
+
+  .purpose-item {
+    gap: 16px;
+  }
+  /* about us ends */
+  /* browse category starts */
+  .category-wrapper {
+    gap: 20px;
+  }
+
+  .category-item p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .browse-category {
+    padding: 60px 0 100px;
+  }
+  /* browse category ends */
+
+  /* latest eyeware starts */
+  .latest-eyeware {
+    padding: 60px 0;
+  }
+
+  .eyeware-items-wrapper {
+    gap: 20px;
+  }
+
+  .section-label {
+    font-size: 18px; /* Slightly smaller font */
+    line-height: 27px;
+  }
+
+  .shopnow-btn {
+    font-size: 14px; /* Adjust button text size */
+    padding: 14px;
+  }
+
+  .shopnow-btn span {
+    width: 20px;
+    height: 20px;
+  }
+  /* latest eyeware ends */
+
+  /* freye special starts */
+  .freye-specials {
+    padding: 100px 0; /* Adjust padding */
+  }
+
+  .freye-specials-glasses-wrapper {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px;
+  }
+
+  .freye-specials-tab {
+    font-size: 14px; /* Slightly smaller font */
+  }
+
+  .freye-specials-glass-item-content h3 {
+    font-size: 16px; /* Smaller font size for titles */
+  }
+  /* freye special ends */
+
+  /* personalized eyecare starts */
+  .personalized-eyecare {
+    padding: 60px 0; /* Adjust padding */
+  }
+
+  .personalized-eyecare-content-wrapper {
+    gap: 20px; /* Adjust gap */
+  }
+
+  .personalized-eyecare-item {
+    padding: 14px; /* Adjust padding */
+  }
+
+  .personalized-eyecare-item-left {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .personalized-eyecare-text h3 {
+    font-size: 16px; /* Smaller font size for titles */
+  }
+
+  .personalized-eyecare-text p {
+    font-size: 16px; /* Smaller font size for paragraphs */
+  }
+  /* personalized eyecare ends */
+
+  /* trending collection starts */
+  .trending-collections-title h2 {
+    font-size: 30px; /* Adjust title font size */
+  }
+
+  .trending-collections-title p {
+    font-size: 14px; /* Adjust paragraph font size */
+  }
+
+  .trending-collections-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  /* trending collection ends */
+
+  /* footer starts */
+  .footer {
+    padding: 50px 0px 40px 0;
+  }
+
+  .footer-about {
+    gap: 20px;
+  }
+
+  .footer-section:nth-child(1) {
+    flex: 0 0 100%;
+  }
+
+  .footer-section:nth-child(5) {
+    flex: 0 0 310px;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer-about p {
+    font-size: 15px;
+  }
+
+  .footer-section h3 {
+    font-size: 18px;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 15px;
+  }
+  /* footer ends */
+}
+
+@media (max-width: 768px) {
+  .logo {
+    max-width: 100px;
+  }
+
+  .faq {
+    padding: 40px 0;
+  }
+
+  .accordion-wrapper {
+    max-width: 600px;
+    margin-top: 20px;
+  }
+
+  .accordion-item {
+    margin-bottom: 20px;
+  }
+
+  .accordion-body {
+    font-size: 14px;
+    line-height: 22px;
+    padding: 0 16px 16px 16px;
+  }
+
+  .accordion-button {
+    font-size: 15px;
+    line-height: 24px;
+    padding: 16px;
+  }
+  .testimonials-section {
+    padding: 0px 0px 40px;
+  }
+
+  .testimonial-content {
+    padding: 30px;
+  }
+
+  .testimonial-content p {
+    font-size: 15px;
+    line-height: 26px;
+  }
+
+  .author-info h4 {
+    font-size: 15px;
+  }
+
+  .author-info p {
+    font-size: 15px;
+  }
+  .download-app {
+    gap: 12px;
+  }
+
+  .download-app img {
+    max-width: 160px;
+  }
+
+  .get-our-app {
+    padding: 40px 0 80px;
+  }
+
+  .get-our-app-wrapper {
+    flex-direction: column;
+  }
+
+  .get-our-app-left h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .get-our-app-left p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .get-our-app-right {
+    max-width: 400px;
+    padding: 20px;
+  }
+
+  .get-our-app-right img {
+    max-width: 300px;
+  }
+
+  .about-us {
+    padding: 80px 0;
+  }
+
+  .about-us-wrapper {
+    gap: 30px;
+  }
+
+  .purpose-item {
+    padding: 16px;
+  }
+
+  .purpose-title {
+    font-size: 16px;
+  }
+
+  .purpose-description {
+    font-size: 14px;
+  }
+
+  .purpose-icon {
+    width: 28px;
+    height: 28px;
+    padding: 6px;
+  }
+
+  .about-us-statistics-item h4 {
+    font-size: 32px;
+  }
+
+  .about-us-statistics-item p {
+    font-size: 14px;
+  }
+
+  .about-us-statistics {
+    padding: 16px 24px;
+  }
+
+  .about-us-left {
+    max-height: 350px;
+  }
+
+  /* browse category starts */
+  .category-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .category-item p {
+    font-size: 18px;
+    line-height: 27px;
+    margin: 20px 0;
+  }
+
+  .browse-category {
+    padding: 60px 0 90px;
+  }
+  /* browse category ends */
+
+  /* latest eyeware starts */
+  .latest-eyeware {
+    padding: 50px 0;
+  }
+
+  .eyeware-items-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .eyeware-item:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .eyeware-item:nth-child(2) {
+    flex-direction: row;
+    grid-column: 1 / -1;
+    gap: 16px;
+  }
+
+  .eyeware-item:nth-child(3) {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .eyeware-item-image-wrapper {
+    border-radius: 8px;
+  }
+
+  .section-label {
+    font-size: 16px;
+  }
+
+  .shopnow-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .shopnow-btn span {
+    width: 18px;
+    height: 18px;
+  }
+  /* latest eyeware ends */
+
+  /* freye special starts */
+  .freye-specials {
+    padding: 60px 0; /* Adjust padding */
+  }
+
+  .freye-specials-glasses-wrapper {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 16px;
+  }
+
+  .freye-specials-tab {
+    font-size: 14px; /* Maintain smaller font */
+  }
+
+  .freye-specials-glass-item-content h3 {
+    font-size: 15px; /* Smaller font size for titles */
+  }
+  /* freye special ends */
+
+  /* personalized eyecare starts */
+  .personalized-eyecare {
+    padding: 40px 0; /* Further adjust padding */
+  }
+
+  .personalized-eyecare-content-wrapper {
+    flex-direction: column;
+    gap: 20px; /* Further reduce gap */
+  }
+
+  .personalized-eyecare-item {
+    padding: 12px; /* Further reduce padding */
+  }
+
+  .personalized-eyecare-item-left {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .personalized-eyecare-image {
+    max-width: 100%;
+    height: 400px;
+  }
+  .personalized-eyecare-image img {
+    object-position: top;
+  }
+
+  .personalized-eyecare-text h3 {
+    font-size: 16px; /* Smaller font size for titles */
+  }
+
+  .personalized-eyecare-text p {
+    font-size: 15px; /* Smaller font size for paragraphs */
+  }
+  /* personalized eyecare ends */
+
+  /* trending collection starts */
+  .trending-collections-title h2 {
+    font-size: 28px; /* Further adjust title font size */
+  }
+
+  .trending-collections-title p {
+    font-size: 14px; /* Further adjust paragraph font size */
+  }
+  /* trending collection ends */
+
+  /* footer starts */
+  .footer {
+    padding: 50px 0px 40px 0;
+  }
+
+  .footer-about {
+    gap: 20px;
+  }
+
+  .footer-section:nth-child(1) {
+    flex: 0 0 100%;
+  }
+
+  .footer-section:nth-child(5) {
+    flex: 0 0 auto;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .footer-about p {
+    font-size: 15px;
+  }
+
+  .footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 15px;
+  }
+  /* footer ends */
+}
+
+@media (max-width: 600px) {
+  /* browse category starts */
+  .category-item p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .browse-category {
+    padding: 50px 0 80px;
+  }
+  /* browse category ends */
+
+  .personalized-eyecare-image {
+    height: 300px;
+  }
+
+  .card-info h3 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    max-width: 80px;
+  }
+
+  .faq {
+    padding: 30px 0;
+  }
+
+  .accordion-wrapper {
+    margin-top: 15px;
+  }
+
+  .accordion-item {
+    margin-bottom: 16px;
+  }
+
+  .accordion-body {
+    font-size: 14px; /* No smaller than 14px */
+    line-height: 22px;
+    padding: 0 14px 14px 14px;
+  }
+
+  .accordion-button {
+    font-size: 14px;
+    line-height: 22px;
+    padding: 14px;
+  }
+
+  .accordion-button::after,
+  .accordion-button:not(.collapsed)::after {
+    width: 20px;
+    height: 20px;
+  }
+
+  .testimonials-section {
+    padding: 0px 0px 35px;
+  }
+
+  .testimonial-content {
+    padding: 24px;
+  }
+
+  .testimonial-content p {
+    font-size: 14px; /* Ensure minimum 14px for text */
+    line-height: 24px;
+  }
+
+  .owl-carousel .owl-item img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+  }
+
+  .author-info h4 {
+    font-size: 14px;
+  }
+
+  .author-info p {
+    font-size: 14px; /* Minimum text size */
+  }
+
+  .download-app img {
+    max-width: 140px;
+  }
+
+  .get-our-app {
+    padding: 30px 0 60px;
+  }
+
+  .get-our-app-left h2 {
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  .get-our-app-left p {
+    font-size: 14px; /* No smaller than 14px */
+    line-height: 24px;
+  }
+
+  .get-our-app-right {
+    max-width: 320px;
+    padding: 15px;
+  }
+
+  .get-our-app-right img {
+    max-width: 250px;
+  }
+
+  .about-us {
+    padding: 60px 0;
+  }
+
+  .about-us-wrapper {
+    gap: 24px;
+  }
+
+  .purpose-items-wrapper {
+    gap: 16px;
+  }
+
+  .purpose-item {
+    padding: 12px;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .purpose-title {
+    font-size: 14px;
+  }
+
+  .purpose-description {
+    font-size: 14px;
+  }
+
+  .purpose-icon {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+  }
+
+  .about-us-statistics {
+    padding: 12px 16px;
+  }
+
+  .about-us-statistics-item h4 {
+    font-size: 24px;
+  }
+
+  .about-us-statistics-item p {
+    font-size: 14px;
+  }
+
+  .about-us-left {
+    max-height: 300px;
+  }
+
+  /* browse category starts */
+  .category-wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .category-item p {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 16px 0;
+  }
+
+  .browse-category {
+    padding: 30px 0 30px;
+  }
+  /* browse category ends */
+
+  /* latest eyeware starts */
+  .latest-eyeware {
+    padding: 40px 0;
+  }
+
+  .eyeware-header-wrapper {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+
+  .eyeware-items-wrapper {
+    grid-template-columns: 1fr; /* Stack items in a single column */
+  }
+
+  .eyeware-item:nth-child(1) {
+    grid-column: 1; /* Item 1 occupies the first column */
+    grid-row: 1; /* Item 1 occupies the first row */
+  }
+
+  .eyeware-item:nth-child(2) {
+    grid-column: 1; /* Item 2 occupies the first column */
+    grid-row: 3; /* Item 2 occupies the second row */
+  }
+
+  .eyeware-item:nth-child(3) {
+    grid-column: 1; /* Item 3 occupies the first column */
+    grid-row: 2; /* Item 3 occupies the third row */
+  }
+
+  .section-label {
+    font-size: 14px;
+  }
+
+  .shopnow-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .shopnow-btn span {
+    width: 16px;
+    height: 16px;
+  }
+  /* latest eyeware ends */
+
+  /* freye special starts */
+  .freye-specials {
+    padding: 40px 0; /* Adjust padding */
+  }
+
+  .freye-specials-header {
+    margin-bottom: 30px;
+  }
+
+  .freye-specials-glasses-wrapper {
+    grid-template-columns: 1fr; /* Single column */
+  }
+
+  .freye-specials-tab {
+    font-size: 14px; /* Smaller font */
+    padding: 6px 8px;
+  }
+
+  .freye-specials-glass-item-content h3 {
+    font-size: 14px; /* Smaller font size for titles */
+  }
+  /* freye special ends */
+
+  /* personalized eyecare starts */
+  .personalized-eyecare {
+    padding: 20px 0; /* Adjust padding */
+  }
+
+  .personalized-eyecare-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .personalized-eyecare-content-wrapper {
+    flex-direction: column; /* Stack content vertically */
+    gap: 20px; /* Adjust gap */
+  }
+
+  .personalized-eyecare-content .section-title-left {
+    margin-bottom: 20px;
+  }
+
+  .personalized-eyecare-item {
+    padding: 10px; /* Further reduce padding */
+  }
+
+  .personalized-eyecare-text h3 {
+    font-size: 14px; /* Smaller font size for titles */
+  }
+
+  .personalized-eyecare-text p {
+    font-size: 14px;
+  }
+
+  /* personalized eyecare ends */
+
+  /* trending collection starts */
+  .trending-collections {
+    padding: 40px 0 40px; /* Adjust padding */
+  }
+
+  .trending-collections-cards {
+    grid-template-columns: repeat(1, 1fr); /* Stack items in a single column */
+  }
+
+  .trending-collections-title h2 {
+    font-size: 24px; /* Smaller title font size */
+  }
+
+  .trending-collections-title p {
+    font-size: 14px; /* Smaller paragraph font size */
+  }
+
+  .card-info h3 {
+    font-size: 18px;
+  }
+
+  /* trending collection ends */
+
+  /* footer starts */
+  .footer {
+    padding: 40px 0px 30px 0;
+  }
+
+  .footer-section:nth-child(5) {
+    flex: 0 0 235px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer-about {
+    gap: 20px;
+  }
+
+  .footer-section:nth-child(1) {
+    flex: 0 0 310px;
+  }
+
+  .footer-about p {
+    font-size: 14px;
+  }
+
+  .footer-section h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+
+  .footer-section p {
+    font-size: 14px;
+  }
+
+  .footer-section ul li a {
+    font-size: 14px;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .newsletter-input input {
+    padding: 10px;
+  }
+
+  .newsletter-input button {
+    padding: 9px 18px;
+  }
+
+  /* footer ends */
+}
+
+@media (max-width: 320px) {
+  .get-our-app-left h2 {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .get-our-app-left p {
+    font-size: 13px; /* No smaller than 13px */
+    line-height: 21px;
+  }
+
+  .get-our-app-right {
+    max-width: 280px;
+  }
+
+  .get-our-app-right img {
+    max-width: 200px;
+  }
+
+  .about-us {
+    padding: 40px 0;
+  }
+
+  .about-us-wrapper {
+    gap: 20px;
+  }
+
+  .purpose-items-wrapper {
+    gap: 12px;
+  }
+
+  .purpose-item {
+    padding: 10px;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .purpose-title {
+    font-size: 13px;
+  }
+
+  .purpose-description {
+    font-size: 13px;
+  }
+
+  .purpose-icon {
+    width: 22px;
+    height: 22px;
+    padding: 3px;
+  }
+
+  .about-us-statistics-item h4 {
+    font-size: 20px;
+  }
+
+  .about-us-statistics-item p {
+    font-size: 13px;
+  }
+  /* browse category starts */
+  .category-wrapper {
+    gap: 12px;
+  }
+
+  .category-item p {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .browse-category {
+    padding: 30px 0 30px;
+  }
+  /* browse category ends */
+
+  /* freye special starts */
+  .freye-specials {
+    padding: 30px 0; /* Adjust padding */
+  }
+
+  .freye-specials-tab {
+    font-size: 14px; /* Maintain small font */
+    padding: 5px 6px; /* Adjust padding */
+  }
+
+  .freye-specials-glass-item-content h3 {
+    font-size: 14px; /* Smaller font size for titles */
+  }
+  /* freye special ends */
+
+  /* personalized eyecare starts */
+  .personalized-eyecare {
+    padding: 10px 0; /* Adjust padding */
+  }
+
+  .personalized-eyecare-item {
+    padding: 8px; /* Minimum padding */
+  }
+
+  .personalized-eyecare-item-left {
+    flex-direction: column;
+    text-align: center;
+  }
+  .personalized-eyecare-text h3 {
+    font-size: 14px; /* Smaller font size for titles */
+  }
+
+  /* personalized eyecare ends */
+
+  /* trending collection starts */
+  .trending-collections {
+    padding: 30px 0 30px; /* Further adjust padding */
+  }
+
+  .trending-collections-title h2 {
+    font-size: 20px; /* Smaller title font size */
+  }
+
+  .trending-collections-title p {
+    font-size: 11px; /* Smaller paragraph font size */
+  }
+
+  /* trending collection ends */
+}

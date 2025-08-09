@@ -1,0 +1,496 @@
+.step-title-container {
+  width: 100%;
+  max-width: 970px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  color: #05164d;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  margin-top: 12px;
+}
+.steps-progress-container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #767676;
+  height: 2px;
+  position: relative;
+  margin: 0 auto;
+}
+.completed-steps {
+  background-color: #05164d;
+  height: 2px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+.step-round-container {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 101%;
+}
+.step-round {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #767676;
+  z-index: 100;
+}
+.step-round-active {
+  background-color: #05164d;
+}
+.step-content-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.step-title {
+  color: #05164d;
+  font-family: "Helvetica Neue";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 45px */
+}
+@media screen and (max-width: 650px){
+  .step-title-container .step-title {
+    font-size: 14px;
+  }
+}
+.step-content-container .img-content {
+  padding-top: 0px;
+  max-width: 653px;
+  width: 100%;
+  height: 250px;
+  margin: 0 auto;
+}
+.step-content-container .text-content {
+  margin: 0 auto;
+}
+.step-content-container .img-content img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 24.174px;
+  border: 1.511px solid #dedede;
+}
+.step-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+.step-options .item {
+  display: flex;
+  gap: 12px;
+  border-radius: 10px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+  padding: 16px;
+  cursor: pointer;
+}
+.step-options .step-option-active {
+  background-color: #05164d !important;
+}
+.step-options .item .title {
+  color: #333;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.step-options .item .text {
+  color: #767676;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 16px;
+  width: 100%;
+  max-width: 500px;
+}
+.step-options .item svg {
+  fill: white;
+  border: 1px solid #05164d;
+  border-radius: 50%;
+  margin-top: -4px;
+}
+.step-option-active .title {
+  color: #fff !important;
+}
+.step-option-active .text {
+  color: #fff !important;
+}
+.step-option-active svg {
+  border: 1px solid #fff !important;
+  fill: #05164d !important;
+}
+.step-actions {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.step-actions a, .step-actions button {
+  border-radius: 10px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+  padding: 10px 32px;
+  color: #0d0d0d;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  cursor: pointer;
+}
+.step-actions .next-btn {
+  background: #ffad00;
+}
+
+#product-second-step-submit-btn {
+  display: none;
+}
+#product-step-2 {
+  display: none;
+}
+#product-step-3 {
+  display: none;
+}
+.step-select {
+  border: none;
+  outline: none;
+  color: #767676;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  min-width: 80px;
+}
+.product-step-3-header {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 10px;
+  background: #05164d;
+  margin-bottom: 24px;
+}
+.product-step-3-header-title {
+  color: #fff;
+  font-family: "Helvetica Neue";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.product-step-3-header-text {
+  color: #fff;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 12px;
+}
+
+.step-frame-size-container {
+  padding: 12px 12px 0 12px;
+  border-radius: 10px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+}
+.step-frame-size-container table tr td,
+.step-frame-size-container table tr th,
+.step-frame-size-container select {
+  background-color: transparent;
+}
+.step-frame-size-container select {
+  cursor: pointer;
+}
+.step-frame-size-container table tr th {
+  color: #333;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.step-frame-size-container table tr td {
+  color: #333;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  vertical-align: middle;
+}
+.step-frame-size-container table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+.step-checkbox-items {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.step-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.step-checkbox-item label {
+  color: #767676;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.step-checkbox-item input[type="checkbox"] {
+  border-color: #767676;
+  margin-top: -2px;
+}
+.step-checkbox-item input[type="checkbox"]:checked {
+  background-color: #05164d;
+  border-color: #05164d;
+  outline: none;
+}
+.step-checkbox-item input[type="checkbox"]:focus {
+  outline: none;
+  box-shadow: none;
+  border: 1px solid #05164d;
+}
+.step-checkbox-items textarea {
+  padding: 20px 18px;
+  border-radius: 8px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+  color: #767676;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+.step-checkbox-items textarea::placeholder {
+  color: #c0c0c0;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+.uploaded-step-image {
+  position: relative;
+}
+#uploaded-img {
+  width: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+#step-img-delete-btn {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  width: 24px;
+  height: 24px;
+  background-color: #fff;
+  color: #05164d;
+  outline: none;
+  border: none;
+  border-radius: 50%;
+}
+
+/* accessories page steps design start */
+.step-text-content-container {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #bdbdbd;
+  background: #f8f8f8;
+  margin-top: 16px;
+}
+.step-content-container .accordion-button:not(.collapsed) {
+  background: #05164d;
+  color: var(--Foundation-White-white-50, #fff);
+  font-family: "Helvetica Neue";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  box-shadow: none;
+}
+.step-content-container .accordion-button {
+  box-shadow: none;
+  padding: 24px;
+}
+
+/* lens type steps page */
+.lens-type-step-header {
+  border-radius: 10px 10px 0px 0px;
+  background: #05164d;
+  padding: 16px;
+  color: #fff;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  margin-top: 16px;
+}
+.lens-type-options {
+  padding: 14px;
+  border-radius: 0px 0px 10px 10px;
+  border: 1px solid #dedede;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+.lens-type-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #767676;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+.lens-type-option input[type="checkbox"] {
+  border-color: #767676;
+  margin-top: -2px;
+}
+.lens-type-option input[type="checkbox"]:checked {
+  background-color: #05164d;
+  border-color: #05164d;
+  outline: none;
+}
+.lens-type-option input[type="checkbox"]:focus {
+  outline: none;
+  box-shadow: none;
+  border: 1px solid #05164d;
+}
+@media screen and (min-width: 450px){
+  .step-content-container .img-content {
+    height: 300px;
+  }
+}
+@media screen and (min-width: 620px){
+  .step-content-container .img-content {
+    height: 330px;
+  }
+}
+@media screen and (min-width: 769px){
+  .step-title {
+    font-size: 20px;
+  }
+  .step-title-container {
+    margin-top: 24px;
+  }
+  .step-content-container .img-content {
+    height: 350px;
+  }
+}
+@media screen and (min-width: 992px){}
+@media screen and (min-width: 1300px){
+  .lens-type-options {
+    padding: 24px;
+  }
+  .lens-type-step-header {
+    border-radius: 10px 10px 0px 0px;
+    background: #05164d;
+    padding: 24px;
+    color: #fff;
+    font-family: "Helvetica Neue";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    margin-top: 24px;
+  }
+  .step-text-content-container {
+    padding: 32px;
+    border-radius: 10px;
+    border: 1px solid #bdbdbd;
+    background: #f8f8f8;
+    margin-top: 76px;
+  }
+  .step-frame-size-container table tr td {
+    color: #333;
+    font-family: "Helvetica Neue";
+    font-size: 18px;
+  }
+  .step-frame-size-container table tr th {
+    color: #333;
+    font-family: "Helvetica Neue";
+    font-size: 18px;
+  }
+  .step-frame-size-container {
+    padding: 12px 24px 0 24px;
+  }
+  .step-options .item svg {
+    margin-top: 0;
+  }
+  .step-content-container .text-content {
+    margin: 0 0;
+  }
+  .step-options {
+    margin-top: 30px;
+  }
+  .step-actions a, .step-actions button {
+    padding: 20px 60px;
+    font-size: 16px;
+  }
+  .step-content-container .img-content {
+    margin: 0 0;
+    padding-top: 74px;
+    height: 450px;
+  }
+  
+  .step-content-container {
+    margin-top: 54px;
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+  }
+  .step-title {
+    font-size: 24px;
+  }
+  .step-options .item .title {
+    font-size: 18px;
+  }
+  .step-options .item .text {
+    font-size: 16px;
+  }
+  .step-options .item {
+    display: flex;
+    gap: 16px;
+    border-radius: 10px;
+    border: 1px solid #dedede;
+    background: #f8f8f8;
+    padding: 24px;
+    cursor: pointer;
+  }
+}
+@media screen and (min-width: 1600px){
+  .step-title {
+    font-size: 30px;
+  }
+  .step-content-container .img-content {
+    height: 521px;
+  }
+}

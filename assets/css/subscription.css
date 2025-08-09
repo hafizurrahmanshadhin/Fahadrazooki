@@ -1,0 +1,586 @@
+.subscription-section {
+  max-width: 1296px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.subscription-item-wrapper h2 {
+  color: #05164d;
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.subscription-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  border-radius: 8px;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #dbe1e5;
+  background: #f8f8f8;
+  transition: .3s ease-in-out;
+  overflow: hidden;
+}
+.subscription-card:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.subscription-card img {
+  max-width: 588px;
+  width: 100%;
+  border-radius: 6px;
+}
+.subscription-details {
+  width: 100%;
+}
+
+.subscription-details-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.subscription-details h3 {
+  color: #05164d;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 150%;
+  margin-bottom: 0px;
+}
+.subscription-details p {
+  color: #767676;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 150%;
+  margin-bottom: 16px;
+}
+
+.subscription-details p strong {
+  color: #333;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.edit-button {
+  display: flex;
+  align-items: center;
+  padding: 6px 14px;
+  gap: 10px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  margin-left: auto;
+  margin-bottom: 32px;
+  transition: 0.3s linear;
+}
+
+.edit-button:hover {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.cancel-link-wrapper {
+  text-align: right;
+}
+
+.cancel-link {
+  color: #ffad00;
+  text-align: right;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 150%;
+  margin-left: auto;
+}
+
+.cancel-link:hover {
+  text-decoration: underline;
+}
+
+.previous-subscription {
+  opacity: 0.5;
+}
+
+/* subscription details */
+
+.subscription-detials {
+  padding: 80px 0;
+  max-width: 650px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.subscription-details-wrapper {
+  display: flex;
+  padding: 72px 16px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+  align-self: stretch;
+  border-radius: 8px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+}
+
+.subscription-details-wrapper p {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+}
+
+.subscription-details-wrapper a {
+  color: #05164d;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  text-decoration: underline;
+}
+
+.subscription-details-wrapper button {
+  display: flex;
+  width: 70px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 4px;
+  border: 1px solid #05164d;
+  padding: 4px 0;
+  margin-left: auto;
+  transition-duration: 0.3s;
+}
+.subscription-details-wrapper button:hover {
+  box-shadow: 2px 2px 6px rgb(194, 194, 194);
+}
+
+.cancel-subscription-text {
+  display: block;
+  color: #ffad00;
+  text-align: right;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  margin-top: 16px;
+}
+
+.cancel-subscription-text:hover {
+  text-decoration: underline;
+}
+
+.subscription-cancel {
+  padding: 80px 0;
+}
+
+.subscription-cancel-content-wrappper {
+  display: flex;
+  max-width: 653px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  border-radius: 16px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+}
+
+.subscription-cancel-content-wrappper h2 {
+  color: #333;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 45px */
+}
+
+.subscription-cancel-content-wrappper form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cancel-comment-box {
+  width: 100%;
+  height: 277px;
+  overflow-y: auto;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #a1a1a1;
+  color: #a1a1a1;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  background-color: transparent;
+  resize: none;
+}
+
+.cancel-comment-box::placeholder {
+  color: #a1a1a1;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  background-color: transparent;
+}
+
+.subscription-cancel-content-wrappper form button {
+  display: flex;
+  padding: 20px 60px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: #ffad00;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 150%; /* 24px */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.subscription-cancel-content-wrappper form button:hover {
+  background-color: #e69a00;
+}
+
+/* Responsive Styles */
+
+@media (max-width: 1350px) {
+  .subscription-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .subscription-item-wrapper h2 {
+    font-size: 36px;
+    margin-bottom: 32px;
+  }
+}
+/* For screen sizes up to 1024px */
+@media (max-width: 1024px) {
+  .subscription-section {
+    padding: 60px 20px;
+    gap: 60px;
+  }
+  .subscription-item-wrapper h2 {
+    font-size: 32px;
+    margin-bottom: 32px;
+  }
+
+  .subscription-card {
+    flex-direction: column;
+    padding: 32px;
+    gap: 24px;
+  }
+  .subscription-details h3 {
+    font-size: 28px;
+  }
+  .subscription-details p,
+  .subscription-details p strong,
+  .cancel-link {
+    font-size: 16px;
+  }
+
+  .subscription-details-wrapper {
+    padding: 60px 14px;
+    gap: 14px;
+  }
+
+  .subscription-details-wrapper p,
+  .subscription-details-wrapper a {
+    font-size: 15px;
+  }
+
+  .subscription-details-wrapper button {
+    padding: 4px 0;
+    width: 65px;
+  }
+
+  .cancel-subscription-text {
+    font-size: 15px;
+  }
+
+  .subscription-cancel-content-wrappper {
+    padding: 24px;
+    gap: 14px;
+  }
+
+  .subscription-cancel-content-wrappper h2 {
+    font-size: 28px;
+  }
+
+  .subscription-cancel-content-wrappper form {
+    gap: 28px;
+  }
+
+  .cancel-comment-box {
+    height: 250px;
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+
+  .subscription-cancel-content-wrappper form button {
+    padding: 16px 50px;
+    font-size: 15px;
+  }
+}
+
+/* For screen sizes up to 768px */
+@media (max-width: 768px) {
+  .subscription-section {
+    padding: 50px 20px;
+    gap: 50px;
+  }
+  .subscription-item-wrapper h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+  .subscription-card {
+    padding: 24px;
+    gap: 20px;
+  }
+  .subscription-card img {
+    max-width: 100%;
+  }
+  .subscription-details h3 {
+    font-size: 24px;
+  }
+  .subscription-details p,
+  .subscription-details p strong,
+  .cancel-link {
+    font-size: 15px;
+  }
+  .edit-button {
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+
+  .subscription-detials {
+    padding: 50px 20px;
+  }
+
+  .subscription-details-wrapper {
+    padding: 50px 14px;
+    gap: 14px;
+  }
+
+  .subscription-details-wrapper p,
+  .subscription-details-wrapper a {
+    font-size: 14px;
+  }
+
+  .subscription-details-wrapper button {
+    padding: 3px 0;
+    width: 60px;
+  }
+
+  .cancel-subscription-text {
+    font-size: 14px;
+  }
+
+  .subscription-cancel {
+    padding: 50px 20px;
+  }
+
+  .subscription-cancel-content-wrappper {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .subscription-cancel-content-wrappper h2 {
+    font-size: 24px;
+  }
+
+  .subscription-cancel-content-wrappper form {
+    gap: 24px;
+  }
+
+  .cancel-comment-box {
+    height: 220px;
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+
+  .subscription-cancel-content-wrappper form button {
+    padding: 14px 40px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .subscription-container {
+    gap: 20px;
+  }
+
+  .subscription-card {
+    padding: 16px;
+  }
+  .subscription-item-wrapper h3 {
+    font-size: 24px;
+  }
+}
+
+/* For screen sizes up to 480px */
+@media (max-width: 480px) {
+  .subscription-section {
+    padding: 40px 16px;
+    gap: 40px;
+  }
+  .subscription-item-wrapper h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .subscription-card {
+    padding: 20px;
+    gap: 16px;
+  }
+  .subscription-details h3 {
+    font-size: 20px;
+  }
+  .subscription-details p,
+  .subscription-details p strong,
+  .cancel-link {
+    font-size: 14px;
+  }
+  .edit-button {
+    padding: 4px 10px;
+    gap: 8px;
+  }
+
+  .subscription-detials {
+    padding: 30px 16px;
+  }
+
+  .subscription-details-wrapper {
+    padding: 40px 12px;
+    gap: 14px;
+  }
+
+  .subscription-details-wrapper p,
+  .subscription-details-wrapper a {
+    font-size: 14px;
+  }
+
+  .subscription-details-wrapper button {
+    padding: 3px 0;
+    width: 55px;
+  }
+
+  .cancel-subscription-text {
+    font-size: 14px;
+  }
+
+  .subscription-cancel {
+    padding: 30px 16px;
+  }
+
+  .subscription-cancel-content-wrappper {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .subscription-cancel-content-wrappper h2 {
+    font-size: 20px;
+  }
+
+  .subscription-cancel-content-wrappper form {
+    gap: 22px;
+  }
+
+  .cancel-comment-box {
+    height: 200px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .cancel-comment-box::placeholder {
+    font-size: 14px;
+  }
+
+  .subscription-cancel-content-wrappper form button {
+    padding: 12px 35px;
+    font-size: 14px;
+  }
+}
+
+/* For screen sizes up to 320px */
+@media (max-width: 320px) {
+  .subscription-container {
+    padding: 20px 12px 30px 12px;
+    gap: 30px;
+  }
+
+  .subscription-card {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .subscription-info .delivery,
+  .subscription-info .desc {
+    font-size: 14px;
+  }
+
+  .subscription-info-top .price {
+    font-size: 14px;
+  }
+
+  .subscription-info p {
+    font-size: 14px;
+  }
+
+  .subscription-details-wrapper {
+    padding: 30px 10px;
+    gap: 14px;
+  }
+
+  .subscription-details-wrapper p,
+  .subscription-details-wrapper a {
+    font-size: 14px;
+  }
+
+  .subscription-details-wrapper button {
+    padding: 2px 0;
+    width: 50px;
+  }
+
+  .cancel-subscription-text {
+    font-size: 14px;
+  }
+
+  .subscription-cancel-content-wrappper {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .subscription-cancel-content-wrappper h2 {
+    font-size: 22px;
+  }
+
+  .subscription-cancel-content-wrappper form {
+    gap: 18px;
+  }
+
+  .cancel-comment-box {
+    height: 180px;
+    padding: 4px 10px;
+    font-size: 14px;
+  }
+
+  .subscription-cancel-content-wrappper form button {
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+}

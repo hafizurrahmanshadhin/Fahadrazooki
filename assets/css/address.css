@@ -1,0 +1,367 @@
+.add-new-address-btn {
+  padding: 16px;
+  border-radius: 10px;
+  background: #ffad00;
+  color: #333;
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.address-header {
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #002d62;
+  color: #fff;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+.address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.address-list .item {
+  padding: 20px 16px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-radius: 16px;
+  border: 1px solid #dedede;
+  background: #fff;
+}
+.address-list .item .left {
+  display: flex;
+  gap: 20px;
+}
+.address-list .item .right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.address-list .address-action {
+  padding: 8px 10px;
+  min-width: 103px;
+  border-radius: 6px;
+  color: #333;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+  border: none;
+  outline: none;
+}
+.address-list .action-warning {
+  background: #ffad00;
+}
+.address-list .action-success {
+  background: #8fce99;
+}
+.address-list .action-danger {
+  background: #ff9983;
+}
+.address-list .title {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+}
+.address-list .text {
+  color: #767676;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  width: 100%;
+  max-width: 221px;
+}
+.address-list .default-icon {
+  margin-top: 5px;
+}
+.btn-close {
+  box-shadow: none !important;
+}
+.address-modal-content .modal-title {
+  color: #333 !important;
+  font-size: 20px !important;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.address-modal-content .duel-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 24px;
+}
+.address-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.address-modal-form .item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.address-modal-form .item label {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.address-modal-form .item input,
+.address-modal-form .item textarea {
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: 1px solid #767676;
+  color: #a1a1a1;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  width: 100%;
+  outline: none;
+  background-color: transparent;
+}
+.address-modal-form .item textarea {
+  height: 100px;
+}
+.address-modal-form .item .nice-select {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #767676;
+  color: #a1a1a1;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  width: 100%;
+}
+.address-modal-form .item .nice-select .list {
+  width: 100%;
+}
+.address-modal-form .item .nice-select::after {
+  width: 8px;
+  height: 8px;
+}
+.address-modal-content .modal-footer button[type="submit"] {
+  width: 100%;
+  border-radius: 10px;
+  background: #ffad00 !important;
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  border: none;
+  outline: none;
+  padding: 14px 16px;
+}
+
+/* my orders page design start */
+.my-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.my-orders-list .item {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #dedede;
+  background: #fff;
+}
+.my-orders-list .item .title {
+  color: #333;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.my-orders-list .item .title span {
+  color: #05164d;
+}
+.my-orders-list .item-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.my-orders-list .item-actions .action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #333;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+.my-orders-list .item-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 40px;
+}
+.my-orders-list .img-content {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #dedede;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 156px;
+  height: 108px;
+}
+.my-orders-list .img-content img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.my-orders-list .item-title {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+.my-orders-list .item-text {
+  margin-top: 8px;
+  color: #767676;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+.my-orders-list .cancel {
+  background: #d7443e;
+  border: 1px solid #d7443e;
+  color: #fff !important;
+}
+.my-orders-list .action-tracking {
+  background: #ffad00;
+  border: 1px solid #ffad00;
+}
+.my-orders-list .approved {
+  border: 1px solid #ffad00;
+  color: #ffad00 !important;
+}
+.my-orders-list .processing {
+  border: 1px solid #05164d;
+  color: #05164d !important;
+}
+.my-orders-list .delivered {
+  border: 1px solid #1db435;
+  color: #1db435 !important;
+}
+.order-exchange-btn {
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--Primary, #ffad00);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  float: right;
+  margin-left: auto;
+  margin-top: 40px;
+  gap: 4px;
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+@media screen and (min-width: 769px) {
+    .my-orders-list .item-actions .action {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        color: #333;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 24px;
+        padding: 8px 16px;
+        border-radius: 6px;
+      }
+    .my-orders-list .item-info {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 24px;
+        margin-top: 64px;
+      }
+      .my-orders-list .item-actions {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+}
+
+@media screen and (min-width: 992px) {
+  .address-modal-content .duel-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media screen and (min-width: 1300px) {
+    .my-orders-list .item .title {
+        color: #333;
+        font-size: 24px;
+    }
+    .my-orders-list .item {
+        padding: 32px;
+    }
+  .address-modal-content .modal-title {
+    color: #333 !important;
+    font-size: 30px !important;
+  }
+  .address-list .address-action {
+    padding: 12px 16px;
+    min-width: 143px;
+    border-radius: 6px;
+    color: #333;
+    font-size: 16px;
+  }
+  .address-list .item {
+    padding: 60px 60px;
+  }
+  .add-new-address-btn {
+    padding: 24px;
+    border-radius: 10px;
+    background: #ffad00;
+    color: #333;
+    font-family: "Helvetica Neue";
+    font-size: 18px;
+  }
+  .address-header {
+    padding: 16px 60px;
+    border-radius: 10px;
+    background: #002d62;
+    color: #fff;
+    font-family: "Helvetica Neue";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+  }
+}

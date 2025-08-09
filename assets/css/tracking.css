@@ -1,0 +1,485 @@
+.order-tracking {
+  padding: 80px 0;
+}
+
+.order-details-wrapper {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.order-details,
+.track-order {
+  max-width: 936px;
+  width: 100%;
+}
+
+.order-details,
+.customer-info,
+.track-order {
+  padding: 60px;
+  border-radius: 16px;
+  border: 1px solid #dedede;
+  background: #f8f8f8;
+}
+
+.order-details h2,
+.customer-info h2,
+.track-order h2 {
+  color: #333;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 45px */
+  margin-bottom: 24px;
+}
+
+.tm-new-shipping-classes{
+  width: 46%;
+}
+.tm-new-shipping-classes-2{
+  width: 47%;
+}
+/* Table Styles */
+.order-details-table {
+  border-radius: 6px;
+  border: 1px solid #dedede;
+  padding: 0 16px;
+  overflow-x: auto;
+}
+
+.order-details-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-details-table tr th {
+  padding: 16px 0;
+  color: #333;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  white-space: nowrap;
+  padding-right: 20px;
+}
+
+.order-details-table tr td {
+  padding: 16px 0;
+  color: #767676;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  white-space: nowrap;
+  padding-right: 20px;
+}
+
+.order-details-table tr {
+  border-bottom: 1px solid #bdbdbd;
+  text-align: left;
+}
+
+.order-details-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Customer Information Styles */
+.customer-info-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.customer-info-wrapper label {
+  color: #767676;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 27px */
+}
+
+.customer-info-wrapper p {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  margin-top: 8px;
+}
+
+/* Track Order Section */
+.track-order h2 {
+  margin-bottom: 15px;
+}
+
+.timeline-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.timeline {
+  position: relative;
+  width: 4px;
+  background-color: #999;
+  height: 415px;
+  margin-right: 24px;
+}
+
+.timeline .circle {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: grey;
+}
+
+.timeline .circle:nth-child(1) {
+  top: 0;
+  background-color: #39567a; /* Blue */
+}
+
+.timeline .circle:nth-child(2) {
+  top: 100px;
+  background-color: #39567a; /* Blue */
+}
+
+.timeline .circle:nth-child(3) {
+  top: 200px;
+  background-color: #f0a500; /* Orange */
+}
+
+.timeline .circle:nth-child(4) {
+  top: 300px;
+  background-color: grey;
+}
+
+.timeline .circle:nth-child(5) {
+  top: 400px;
+  background-color: grey;
+}
+
+.timeline-content {
+  display: flex;
+  flex-direction: column;
+  max-width: 623px;
+  width: 100%;
+  gap: 32px;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.timeline-item-left {
+  display: flex;
+  gap: 16px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-item .icon {
+  display: flex;
+  width: 60px;
+  height: 60px;
+  padding: 14px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 30px;
+  border: 1px solid #dedede;
+  background: #fff;
+  margin-left: 0;
+}
+
+.timeline-item-left .text-content h4 {
+  color: #333;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 27px */
+}
+
+.timeline-item-left .text-content p {
+  color: #767676;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  margin: 0;
+  max-width: 238px;
+  width: 100%;
+}
+
+.timeline-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  border: 2px solid #ccc;
+  appearance: none;
+  cursor: pointer;
+}
+
+.timeline-item input[type="checkbox"]:checked {
+  background-color: #f0a500;
+  border-color: #f0a500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-item input[type="checkbox"]:checked::before {
+  content: "✓";
+  font-size: 16px;
+  color: white;
+  position: absolute;
+}
+
+
+
+@media (max-width: 1450px) {
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 40px;
+  }
+
+  .order-details-wrapper {
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 24px;
+  }
+
+  .order-details-wrapper {
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .tm-new-shipping-classes{
+    width: 100%;
+  }
+  .tm-new-shipping-classes-2{
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .order-details-wrapper {
+    flex-direction: column;
+    gap: 20px; /* Reduced gap */
+  }
+
+  .order-details,
+  .track-order {
+    max-width: 100%;
+  }
+
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 40px; /* Reduced padding */
+  }
+
+  .order-details h2,
+  .customer-info h2,
+  .track-order h2 {
+    font-size: 26px; /* Slightly smaller headings */
+    line-height: 130%;
+  }
+
+  .order-details-table tr th,
+  .order-details-table tr td {
+    font-size: 16px; /* Slightly smaller text */
+  }
+
+  .timeline {
+    height: 400px;
+  }
+
+  .timeline .circle {
+    width: 14px;
+    height: 14px; /* Smaller circles */
+  }
+
+  .timeline-item-left .text-content h4 {
+    font-size: 16px; /* Smaller headings */
+  }
+}
+
+@media (max-width: 768px) {
+  .order-details-wrapper {
+    gap: 16px; /* Smaller gap */
+  }
+
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 30px; /* Reduced padding for smaller screens */
+  }
+
+  .order-details h2,
+  .customer-info h2,
+  .track-order h2 {
+    font-size: 22px; /* Smaller heading size */
+  }
+
+  .order-details-table tr th,
+  .order-details-table tr td {
+    font-size: 15px; /* Minimum text size */
+  }
+
+  .customer-info-wrapper {
+    gap: 14px;
+  }
+
+  .customer-info-wrapper label {
+    font-size: 16px;
+  }
+
+  .customer-info-wrapper p {
+    font-size: 15px;
+  }
+
+  .timeline {
+    height: 380px;
+    margin-right: 18px;
+  }
+
+  .timeline .circle {
+    width: 12px;
+    height: 12px; /* Smaller circles */
+  }
+
+  .timeline .circle:nth-child(4) {
+    top: 285px;
+  }
+
+  .timeline .circle:nth-child(5) {
+    top: 370px;
+  }
+
+  .timeline-item .icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .timeline-item-left .text-content h4 {
+    font-size: 15px; /* Minimum heading size */
+  }
+
+  .timeline-item-left .text-content p {
+    font-size: 15px; /* Minimum text size */
+  }
+
+  .timeline-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px; /* Smaller checkbox */
+  }
+
+  .timeline-item input[type="checkbox"]:checked::before {
+    font-size: 15px; /* Adjust checkmark size */
+  }
+}
+
+@media (max-width: 480px) {
+  .order-details-wrapper {
+    gap: 14px; /* Minimum gap */
+  }
+
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 20px; /* Further reduced padding */
+  }
+
+  .order-details h2,
+  .customer-info h2,
+  .track-order h2 {
+    font-size: 18px; /* Smaller heading size */
+  }
+
+  .order-details-table tr th,
+  .order-details-table tr td {
+    font-size: 14px; /* Minimum text size */
+  }
+
+  .timeline .circle {
+    width: 10px;
+    height: 10px; /* Smaller circles */
+  }
+
+  .timeline-item-left .text-content h4 {
+    font-size: 14px; /* Minimum heading size */
+  }
+
+  .timeline-item-left .text-content p {
+    font-size: 14px; /* Minimum text size */
+  }
+
+  .timeline-item input[type="checkbox"] {
+    width: 14px;
+    height: 14px; /* Smaller checkbox */
+  }
+
+  .timeline-item input[type="checkbox"]:checked::before {
+    font-size: 12px; /* Smaller checkmark size */
+  }
+  .timeline-content {
+    gap: 20px;
+}
+.timeline-item-left {
+  gap: 8px;
+}
+}
+
+@media (max-width: 320px) {
+  .order-details-wrapper {
+    gap: 12px; /* Minimum gap for very small screens */
+  }
+
+  .order-details,
+  .customer-info,
+  .track-order {
+    padding: 16px; /* Minimal padding */
+  }
+
+  .order-details h2,
+  .customer-info h2,
+  .track-order h2 {
+    font-size: 16px; /* Reduced heading size */
+  }
+
+  .timeline .circle {
+    width: 8px;
+    height: 8px; /* Smaller circles */
+  }
+
+  .timeline-item-left .text-content h4 {
+    font-size: 13px; /* Slightly smaller heading */
+  }
+
+  .timeline-item-left .text-content p {
+    font-size: 13px; /* Slightly smaller text */
+  }
+
+  .timeline-item input[type="checkbox"] {
+    width: 12px;
+    height: 12px; /* Smaller checkbox */
+  }
+
+  .timeline-item input[type="checkbox"]:checked::before {
+    font-size: 10px; /* Smaller checkmark size */
+  }
+}

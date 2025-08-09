@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1 , maximum-scale=1"
+    />
+    <title>Product Details | Freye</title>
+
+    <!-- ==== All Css Links ==== -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/plugins/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/aos.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.theme.default.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/magnific-popup.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/nice-select.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/plugins/all.min.css" />
+    <link rel="stylesheet" href="./assets/css/plugins/fontawesome.min.css" />
+
+    <!-- All custom CSS Links -->
+    <link rel="stylesheet" type="text/css" href="./assets/css/common.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/home.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/product-details.css"
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/css/eyeglass.css" />
+  </head>
+  <body class="product-details-page">
+    <header>
+      <nav class="navbar">
+        <div class="navbar-wrapper my-container">
+          <div class="logo">
+            <img src="./assets/images/logo.png" alt="Logo" />
+          </div>
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./eyeglass.html">Eyeglass</a></li>
+            <li><a href="./sunglass.html">Sunglass</a></li>
+            <li><a href="./contact-lense.html">Contact Lenses</a></li>
+            <li><a href="./accessories.html" class="active">Accessories</a></li>
+            <li><a href="./subscription-summary.html">Subscription</a></li>
+            <li><a href="#">Brand</a></li>
+            <li><a href="./appointment.html">Appointment</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+          <div class="search-cart">
+            <div class="search-bar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15494)">
+                  <path
+                    d="M11.6667 11.6667L14.6667 14.6667"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13.3333 7.33331C13.3333 4.01961 10.6471 1.33331 7.33334 1.33331C4.01964 1.33331 1.33334 4.01961 1.33334 7.33331C1.33334 10.647 4.01964 13.3333 7.33334 13.3333C10.6471 13.3333 13.3333 10.647 13.3333 7.33331Z"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15494">
+                    <rect width="16" height="16" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              <input type="text" placeholder="I'm Searching For..." />
+            </div>
+            <span class="icon"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="21"
+                height="22"
+                viewBox="0 0 21 22"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15499)">
+                  <path
+                    d="M10.5 19.1833C10.201 19.1833 9.9128 19.075 9.68816 18.8782C8.83979 18.1364 8.0219 17.4393 7.30027 16.8244L7.29658 16.8212C5.18092 15.0183 3.35396 13.4613 2.08281 11.9275C0.661868 10.213 0 8.58718 0 6.81116C0 5.08564 0.59169 3.4937 1.66593 2.32845C2.753 1.14942 4.24462 0.500061 5.86649 0.500061C7.07871 0.500061 8.18884 0.88331 9.16603 1.63906C9.65916 2.02051 10.1061 2.48739 10.5 3.03195C10.8939 2.48739 11.3408 2.02051 11.8341 1.63906C12.8113 0.88331 13.9214 0.500061 15.1336 0.500061C16.7553 0.500061 18.2471 1.14942 19.3342 2.32845C20.4084 3.4937 21 5.08564 21 6.81116C21 8.58714 20.3383 10.2129 18.9173 11.9274C17.6461 13.4613 15.8193 15.0181 13.704 16.8209C12.9811 17.4368 12.1619 18.135 11.3116 18.8786C11.0869 19.0751 10.7985 19.1834 10.5 19.1833ZM5.86649 1.7302C4.59231 1.7302 3.42176 2.23875 2.5702 3.16222C1.706 4.09967 1.22997 5.39551 1.22997 6.81116C1.22997 8.30487 1.78512 9.64074 3.02986 11.1427C4.23293 12.5944 6.02239 14.1193 8.09434 15.8851L8.09815 15.8883C8.82248 16.5056 9.64362 17.2054 10.4982 17.9527C11.3579 17.204 12.1803 16.503 12.9061 15.8847C14.9779 14.119 16.7672 12.5944 17.9703 11.1427C19.2148 9.64074 19.77 8.30487 19.77 6.81116C19.77 5.39547 19.294 4.09963 18.4298 3.16222C17.5784 2.23875 16.4077 1.7302 15.1336 1.7302C14.2002 1.7302 13.3432 2.02695 12.5865 2.61203C11.9121 3.13371 11.4424 3.79316 11.1669 4.25458C11.0253 4.49186 10.7761 4.63348 10.5 4.63348C10.2239 4.63348 9.97461 4.49186 9.83298 4.25458C9.55777 3.79316 9.08798 3.13371 8.41344 2.61203C7.65678 2.02695 6.79976 1.7302 5.86649 1.7302Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15499">
+                    <rect
+                      width="21"
+                      height="21"
+                      fill="white"
+                      transform="translate(0 0.5)"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+            </span>
+            <span class="icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22px"
+                height="22px"
+                viewBox="0 0 576 512"
+                fill="white"
+              >
+                <path
+                  d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"
+                />
+              </svg>
+            </span>
+            <span
+              class="icon"
+              data-bs-toggle="modal"
+              data-bs-target="#notificationModal"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M2.52992 14.7696C2.31727 16.1636 3.268 17.1312 4.43205 17.6134C8.89481 19.4622 15.1052 19.4622 19.5679 17.6134C20.732 17.1312 21.6827 16.1636 21.4701 14.7696C21.3394 13.9129 20.6932 13.1995 20.2144 12.5029C19.5873 11.5793 19.525 10.5718 19.5249 9.5C19.5249 5.35786 16.1559 2 12 2C7.84413 2 4.47513 5.35786 4.47513 9.5C4.47503 10.5718 4.41272 11.5793 3.78561 12.5029C3.30684 13.1995 2.66061 13.9129 2.52992 14.7696Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 19C8.45849 20.7252 10.0755 22 12 22C13.9245 22 15.5415 20.7252 16 19"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="icon"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="24"
+                viewBox="0 0 22 24"
+                fill="none"
+              >
+                <path
+                  d="M2.75 22H19.25C19.25 17.5817 15.5564 14 11 14C6.44365 14 2.75 17.5817 2.75 22Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M15.125 6.5C15.125 8.98528 13.2782 11 11 11C8.72183 11 6.875 8.98528 6.875 6.5C6.875 4.01472 8.72183 2 11 2C13.2782 2 15.125 4.01472 15.125 6.5Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+          </div>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <aside class="mobile-nav">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./eyeglass.html">Eyeglass</a></li>
+        <li><a href="./sunglass.html">Sunglass</a></li>
+        <li><a href="./contact-lense.html">Contact Lenses</a></li>
+        <li><a href="./accessories.html">Accessories</a></li>
+        <li><a href="./subscription-summary.html">Subscription</a></li>
+        <li><a href="#">Brand</a></li>
+        <li><a href="./appointment.html">Appointment</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </aside>
+
+    <section class="page-header">
+      <div class="my-container">
+        <div class="page-content-wrapper">
+          <div class="back-link">
+            <a href="./index.html"> Home </a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 18 18"
+              fill="none"
+            >
+              <path
+                d="M6.75004 4.5L11.25 9L6.75 13.5"
+                stroke="#05164D"
+                stroke-width="1.5"
+                stroke-miterlimit="16"
+              />
+            </svg>
+            <a href="./product-details2.html">Product Details</a>
+          </div>
+          <h1 class="page-title">Product Details</h1>
+        </div>
+      </div>
+    </section>
+
+    <main class="my-container">
+      <section class="product-info">
+        <div class="product-info-contents-wrapper">
+          <div class="image-slider product-content-left">
+            <div class="thumbnails">
+              <div class="thumbnails-img-wrapper">
+                <img
+                  src="./assets/images/product-details-slider1.png"
+                  alt="Thumbnail 1"
+                  class="thumbnail"
+                  alt="Thumbnail 1"
+                  class="thumbnail"
+                />
+              </div>
+              <div class="thumbnails-img-wrapper">
+                <img
+                  src="./assets/images/product-details-slider3.png"
+                  alt="Thumbnail 2"
+                  class="thumbnail"
+                />
+              </div>
+              <div class="thumbnails-img-wrapper">
+                <img
+                  src="./assets/images/product-details-slider4.png"
+                  alt="Thumbnail 3"
+                  class="thumbnail"
+                />
+              </div>
+            </div>
+            <div class="main-image">
+              <img
+                id="display-image"
+                src="./assets/images/product-details-slider1.png"
+                alt="Main Image"
+                class="thumbnail"
+              />
+              <div id="magnifier" class="magnifier"></div>
+            </div>
+          </div>
+          <div class="product-content-right">
+            <h3 class="product-content-title">Precey OX2514</h3>
+
+            <div class="product-content-rating">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="15"
+                viewBox="0 0 16 15"
+                fill="none"
+              >
+                <path
+                  d="M8 0L10.0549 5.17168L15.6085 5.52786L11.3249 9.08032L12.7023 14.4721L8 11.496L3.29772 14.4721L4.67511 9.08032L0.391548 5.52786L5.9451 5.17168L8 0Z"
+                  fill="#F4CC68"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="15"
+                viewBox="0 0 16 15"
+                fill="none"
+              >
+                <path
+                  d="M8 0L10.0549 5.17168L15.6085 5.52786L11.3249 9.08032L12.7023 14.4721L8 11.496L3.29772 14.4721L4.67511 9.08032L0.391548 5.52786L5.9451 5.17168L8 0Z"
+                  fill="#F4CC68"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="15"
+                viewBox="0 0 16 15"
+                fill="none"
+              >
+                <path
+                  d="M8 0L10.0549 5.17168L15.6085 5.52786L11.3249 9.08032L12.7023 14.4721L8 11.496L3.29772 14.4721L4.67511 9.08032L0.391548 5.52786L5.9451 5.17168L8 0Z"
+                  fill="#F4CC68"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="15"
+                viewBox="0 0 16 15"
+                fill="none"
+              >
+                <path
+                  d="M8 0L10.0549 5.17168L15.6085 5.52786L11.3249 9.08032L12.7023 14.4721L8 11.496L3.29772 14.4721L4.67511 9.08032L0.391548 5.52786L5.9451 5.17168L8 0Z"
+                  fill="#F4CC68"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="15"
+                viewBox="0 0 16 15"
+                fill="none"
+              >
+                <path
+                  d="M8 0L10.0549 5.17168L15.6085 5.52786L11.3249 9.08032L12.7023 14.4721L8 11.496L3.29772 14.4721L4.67511 9.08032L0.391548 5.52786L5.9451 5.17168L8 0Z"
+                  fill="#F4CC68"
+                />
+              </svg>
+              <span>4.5 (100)</span>
+            </div>
+
+            <h5 class="product-content-starting-at">
+              Usages: 20 pack, 40 lenses per box
+            </h5>
+
+            <div class="product-content-total">
+              <span>Frame Total :</span>
+              <strong>$150</strong>
+            </div>
+
+            <div class="eye-section">
+              <div class="right-eye-option">
+                <div class="right-eye-label">Right Eye (OD)</div>
+                <select class="right-eye-dropdown">
+                  <option class="dropdown-item">2 Boxes</option>
+                  <option class="dropdown-item">1 Box</option>
+                  <option class="dropdown-item">3 Boxes</option>
+                </select>
+              </div>
+
+              <div class="left-eye-option">
+                <div class="left-eye-label">Left Eye (OD)</div>
+                <select class="left-eye-dropdown">
+                  <option class="dropdown-item">2 Boxes</option>
+                  <option class="dropdown-item">1 Box</option>
+                  <option class="dropdown-item">3 Boxes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="order-options">
+              <label class="option">
+                <input type="checkbox" name="one-time-order" />
+                <span> One time order </span>
+              </label>
+
+              <label class="option">
+                <input type="checkbox" name="subscription" checked />
+                <span
+                  >Subscription - 10% discount<br />
+                  and free shipping</span
+                >
+              </label>
+              <ul>
+                <li>Always 10% Discount</li>
+                <li>No Commitment Period</li>
+                <li>Free Shipping and climate-smart deliveries</li>
+              </ul>
+            </div>
+
+            <div class="product-content-button-wrapper">
+              <a href="./lense-type-page.html"> Select Lenses </a>
+              <a>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                >
+                  <path
+                    d="M4.8695 23.652C4.48531 23.652 4.17383 23.3405 4.17383 22.9563V9.04333C4.17383 8.65913 4.48531 8.34766 4.8695 8.34766C5.2537 8.34766 5.56517 8.65913 5.56517 9.04333V22.9563C5.56511 23.3405 5.2537 23.652 4.8695 23.652ZM7.65206 20.8694C7.26787 20.8694 6.95639 20.5579 6.95639 20.1737V9.04333C6.95639 8.65913 7.26787 8.34766 7.65206 8.34766C8.03626 8.34766 8.34774 8.65913 8.34774 9.04333V20.1738C8.34774 20.5579 8.03626 20.8694 7.65206 20.8694ZM10.4347 20.8694C10.0505 20.8694 9.73902 20.5579 9.73902 20.1737V9.04333C9.73902 8.65913 10.0505 8.34766 10.4347 8.34766C10.8189 8.34766 11.1304 8.65913 11.1304 9.04333V20.1738C11.1304 20.5579 10.8189 20.8694 10.4347 20.8694ZM13.2173 20.8694C12.8331 20.8694 12.5216 20.5579 12.5216 20.1737V9.04333C12.5216 8.65913 12.8331 8.34766 13.2173 8.34766C13.6015 8.34766 13.913 8.65913 13.913 9.04333V20.1738C13.9129 20.5579 13.6015 20.8694 13.2173 20.8694ZM15.9999 23.652C15.6157 23.652 15.3042 23.3405 15.3042 22.9563V9.04333C15.3042 8.65913 15.6157 8.34766 15.9999 8.34766C16.3841 8.34766 16.6956 8.65913 16.6956 9.04333V22.9563C16.6956 23.3405 16.3841 23.652 15.9999 23.652ZM18.7825 20.8694C18.3983 20.8694 18.0868 20.5579 18.0868 20.1737V9.04333C18.0868 8.65913 18.3983 8.34766 18.7825 8.34766C19.1667 8.34766 19.4782 8.65913 19.4782 9.04333V20.1738C19.4782 20.5579 19.1667 20.8694 18.7825 20.8694ZM21.5651 20.8694C21.1809 20.8694 20.8695 20.5579 20.8695 20.1737V9.04333C20.8695 8.65913 21.1809 8.34766 21.5651 8.34766C21.9493 8.34766 22.2608 8.65913 22.2608 9.04333V20.1738C22.2607 20.5579 21.9493 20.8694 21.5651 20.8694ZM24.3477 20.8694C23.9635 20.8694 23.652 20.5579 23.652 20.1737V9.04333C23.652 8.65913 23.9635 8.34766 24.3477 8.34766C24.7319 8.34766 25.0434 8.65913 25.0434 9.04333V20.1738C25.0434 20.5579 24.7319 20.8694 24.3477 20.8694ZM27.1303 23.652C26.7461 23.652 26.4347 23.3405 26.4347 22.9563V9.04333C26.4347 8.65913 26.7461 8.34766 27.1303 8.34766C27.5145 8.34766 27.826 8.65913 27.826 9.04333V22.9563C27.826 23.3405 27.5145 23.652 27.1303 23.652ZM7.65206 23.652C7.56075 23.6551 7.47005 23.636 7.38774 23.5964C7.30073 23.5671 7.22364 23.5141 7.16515 23.4433C6.8962 23.1875 6.8855 22.7622 7.14128 22.4933C7.14904 22.4851 7.157 22.4772 7.16515 22.4694C7.22359 22.3986 7.3007 22.3456 7.38774 22.3164C7.51401 22.2643 7.65291 22.2511 7.78672 22.2784C7.92053 22.3057 8.04319 22.3722 8.13904 22.4694C8.408 22.7437 8.40369 23.1842 8.12932 23.4532C8.00168 23.5783 7.83078 23.6495 7.65206 23.652ZM10.4347 23.652C10.3434 23.6551 10.2527 23.636 10.1704 23.5964C10.0834 23.5671 10.0063 23.5141 9.94778 23.4433C9.67882 23.1875 9.66813 22.7622 9.92391 22.4933C9.93167 22.4851 9.93963 22.4772 9.94778 22.4694C10.0062 22.3986 10.0833 22.3456 10.1704 22.3164C10.2965 22.2636 10.4356 22.25 10.5696 22.2773C10.7036 22.3046 10.8262 22.3715 10.9217 22.4694C10.9924 22.5279 11.0454 22.605 11.0747 22.692C11.1114 22.7753 11.1304 22.8653 11.1304 22.9564C11.1304 23.0474 11.1114 23.1374 11.0747 23.2207C11.0457 23.3079 10.9927 23.3851 10.9217 23.4433C10.8597 23.5103 10.7843 23.5635 10.7004 23.5994C10.6165 23.6354 10.526 23.6533 10.4347 23.652ZM13.2173 23.652C13.126 23.6551 13.0353 23.636 12.953 23.5964C12.866 23.5671 12.7889 23.5141 12.7304 23.4433C12.4615 23.1875 12.4508 22.7622 12.7065 22.4933C12.7143 22.4851 12.7223 22.4772 12.7304 22.4694C12.7888 22.3986 12.866 22.3456 12.953 22.3164C13.0791 22.2636 13.2182 22.25 13.3522 22.2773C13.4862 22.3046 13.6089 22.3715 13.7043 22.4694C13.7751 22.5279 13.8281 22.605 13.8574 22.692C13.8941 22.7753 13.913 22.8653 13.913 22.9564C13.913 23.0474 13.8941 23.1374 13.8574 23.2207C13.8284 23.3079 13.7753 23.3851 13.7043 23.4433C13.6423 23.5103 13.5669 23.5635 13.483 23.5994C13.3991 23.6354 13.3086 23.6533 13.2173 23.652ZM18.7825 23.652C18.3984 23.6466 18.0913 23.3308 18.0967 22.9467C18.0992 22.768 18.1704 22.5971 18.2955 22.4694C18.5661 22.2043 18.999 22.2043 19.2694 22.4694C19.3402 22.5279 19.3932 22.605 19.4225 22.692C19.4592 22.7753 19.4782 22.8653 19.4782 22.9564C19.4782 23.0474 19.4592 23.1374 19.4225 23.2207C19.3935 23.3079 19.3404 23.3851 19.2694 23.4433C19.2074 23.5103 19.132 23.5635 19.0482 23.5994C18.9643 23.6354 18.8738 23.6533 18.7825 23.652ZM21.5651 23.652C21.181 23.6466 20.8739 23.3308 20.8793 22.9467C20.8818 22.768 20.953 22.5971 21.0782 22.4694C21.3487 22.2043 21.7816 22.2043 22.0521 22.4694C22.321 22.7437 22.3167 23.1842 22.0423 23.4532C21.9147 23.5783 21.7438 23.6495 21.5651 23.652ZM24.3477 23.652C24.2564 23.6533 24.1659 23.6354 24.082 23.5994C23.9981 23.5635 23.9227 23.5103 23.8607 23.4433C23.7897 23.3851 23.7366 23.3079 23.7077 23.2207C23.671 23.1374 23.652 23.0474 23.652 22.9564C23.652 22.8653 23.671 22.7753 23.7077 22.692C23.7369 22.605 23.7899 22.5279 23.8607 22.4694C24.1312 22.2043 24.5642 22.2043 24.8346 22.4694C25.1036 22.7437 25.0993 23.1842 24.8249 23.4532C24.6973 23.5783 24.5264 23.6495 24.3477 23.652Z"
+                    fill="#05164D"
+                  />
+                  <path
+                    d="M0.695673 9.73902C0.311478 9.73902 0 9.42761 0 9.04341V4.8695C0 4.48531 0.311478 4.17383 0.695673 4.17383H4.86958C5.25378 4.17383 5.56526 4.48531 5.56526 4.8695C5.56526 5.2537 5.25378 5.56517 4.86958 5.56517H1.39128V9.04341C1.39128 9.42761 1.07987 9.73902 0.695673 9.73902ZM4.86958 27.826H0.695673C0.311478 27.826 0 27.5145 0 27.1303V22.9564C0 22.5722 0.311478 22.2607 0.695673 22.2607C1.07987 22.2607 1.39128 22.5722 1.39128 22.9564V26.4347H4.86952C5.25371 26.4347 5.56519 26.7461 5.56519 27.1303C5.56519 27.5145 5.25378 27.826 4.86958 27.826ZM31.3043 9.73902C30.9201 9.73902 30.6087 9.42754 30.6087 9.04335V5.56511H27.1304C26.7462 5.56511 26.4347 5.25363 26.4347 4.86944C26.4347 4.48524 26.7462 4.17383 27.1304 4.17383H31.3043C31.6885 4.17383 32 4.48531 32 4.8695V9.04341C32 9.42761 31.6885 9.73902 31.3043 9.73902ZM31.3043 27.826H27.1304C26.7462 27.826 26.4347 27.5145 26.4347 27.1303C26.4347 26.7461 26.7462 26.4347 27.1304 26.4347H30.6087V22.9564C30.6087 22.5722 30.9201 22.2607 31.3043 22.2607C31.6885 22.2607 32 22.5722 32 22.9564V27.1303C32 27.5145 31.6885 27.826 31.3043 27.826Z"
+                    fill="#05164D"
+                  />
+                  <path
+                    d="M4.86958 23.6521C4.48539 23.6521 4.17391 23.3406 4.17391 22.9564V9.04341C4.17391 8.65922 4.48539 8.34774 4.86958 8.34774C5.25378 8.34774 5.56526 8.65922 5.56526 9.04341V22.9564C5.56519 23.3406 5.25378 23.6521 4.86958 23.6521ZM7.65215 20.8695C7.26795 20.8695 6.95647 20.558 6.95647 20.1738V9.04341C6.95647 8.65922 7.26795 8.34774 7.65215 8.34774C8.03634 8.34774 8.34782 8.65922 8.34782 9.04341V20.1739C8.34782 20.558 8.03634 20.8695 7.65215 20.8695ZM10.4348 20.8695C10.0506 20.8695 9.7391 20.558 9.7391 20.1738V9.04341C9.7391 8.65922 10.0506 8.34774 10.4348 8.34774C10.819 8.34774 11.1304 8.65922 11.1304 9.04341V20.1739C11.1304 20.558 10.819 20.8695 10.4348 20.8695ZM13.2174 20.8695C12.8332 20.8695 12.5217 20.558 12.5217 20.1738V9.04341C12.5217 8.65922 12.8332 8.34774 13.2174 8.34774C13.6016 8.34774 13.9131 8.65922 13.9131 9.04341V20.1739C13.913 20.558 13.6016 20.8695 13.2174 20.8695ZM16 23.6521C15.6158 23.6521 15.3043 23.3406 15.3043 22.9564V9.04341C15.3043 8.65922 15.6158 8.34774 16 8.34774C16.3842 8.34774 16.6956 8.65922 16.6956 9.04341V22.9564C16.6956 23.3406 16.3842 23.6521 16 23.6521ZM18.7826 20.8695C18.3984 20.8695 18.0869 20.558 18.0869 20.1738V9.04341C18.0869 8.65922 18.3984 8.34774 18.7826 8.34774C19.1668 8.34774 19.4783 8.65922 19.4783 9.04341V20.1739C19.4783 20.558 19.1668 20.8695 18.7826 20.8695ZM21.5652 20.8695C21.181 20.8695 20.8696 20.558 20.8696 20.1738V9.04341C20.8696 8.65922 21.181 8.34774 21.5652 8.34774C21.9494 8.34774 22.2609 8.65922 22.2609 9.04341V20.1739C22.2608 20.558 21.9494 20.8695 21.5652 20.8695ZM24.3478 20.8695C23.9636 20.8695 23.6521 20.558 23.6521 20.1738V9.04341C23.6521 8.65922 23.9636 8.34774 24.3478 8.34774C24.732 8.34774 25.0435 8.65922 25.0435 9.04341V20.1739C25.0435 20.558 24.732 20.8695 24.3478 20.8695ZM27.1304 23.6521C26.7462 23.6521 26.4347 23.3406 26.4347 22.9564V9.04341C26.4347 8.65922 26.7462 8.34774 27.1304 8.34774C27.5146 8.34774 27.8261 8.65922 27.8261 9.04341V22.9564C27.8261 23.3406 27.5146 23.6521 27.1304 23.6521ZM7.65215 23.6521C7.56086 23.6549 7.47022 23.6358 7.38782 23.5965C7.3009 23.567 7.22385 23.514 7.16523 23.4434C6.89628 23.1865 6.8865 22.7602 7.14339 22.4914C7.1505 22.4839 7.1578 22.4766 7.16523 22.4695C7.22382 22.3989 7.30088 22.3459 7.38782 22.3164C7.55719 22.2469 7.74717 22.2469 7.91654 22.3164C8.00366 22.3455 8.08081 22.3986 8.13912 22.4695C8.40808 22.7438 8.40378 23.1843 8.12941 23.4532C8.00176 23.5784 7.83087 23.6496 7.65215 23.6521ZM10.4348 23.6521C10.0506 23.6475 9.74295 23.3323 9.74758 22.9481C9.74972 22.7689 9.82095 22.5974 9.94643 22.4694C10.0417 22.3712 10.1643 22.304 10.2984 22.2767C10.4325 22.2494 10.5717 22.2632 10.6977 22.3164C10.7849 22.3454 10.862 22.3985 10.9203 22.4694C11.1893 22.7437 11.185 23.1842 10.9107 23.4532C10.7834 23.578 10.613 23.6492 10.4348 23.6521ZM13.2174 23.6521C12.8332 23.6475 12.5256 23.3323 12.5302 22.9481C12.5323 22.7689 12.6036 22.5974 12.7291 22.4694C12.7876 22.3988 12.8647 22.3458 12.9516 22.3164C13.0779 22.2644 13.2168 22.2511 13.3506 22.2784C13.4844 22.3057 13.6071 22.3722 13.7029 22.4694C13.9719 22.7437 13.9676 23.1842 13.6932 23.4532C13.5656 23.5783 13.3947 23.6496 13.216 23.652H13.2174V23.6521ZM18.7826 23.6521C18.6914 23.6535 18.6011 23.6345 18.5183 23.5965C18.4313 23.567 18.3543 23.514 18.2957 23.4434C18.0267 23.1865 18.0169 22.7602 18.2738 22.4914C18.2809 22.4839 18.2882 22.4766 18.2957 22.4695C18.3543 22.3989 18.4313 22.3459 18.5183 22.3164C18.6876 22.2469 18.8776 22.2469 19.047 22.3164C19.1341 22.3455 19.2113 22.3986 19.2696 22.4695C19.5385 22.7438 19.5342 23.1843 19.2599 23.4532C19.1322 23.5783 18.9613 23.6495 18.7826 23.6521ZM21.5652 23.6521C21.4741 23.6535 21.3837 23.6345 21.3009 23.5965C21.214 23.567 21.1369 23.514 21.0783 23.4434C20.8094 23.1865 20.7996 22.7602 21.0565 22.4914C21.0636 22.4839 21.0709 22.4766 21.0783 22.4695C21.3488 22.2043 21.7817 22.2043 22.0522 22.4695C22.3212 22.7242 22.3327 23.1486 22.0781 23.4175C22.0697 23.4264 22.0611 23.435 22.0522 23.4434C21.9938 23.5143 21.9167 23.5673 21.8296 23.5965C21.7468 23.6347 21.6564 23.6537 21.5652 23.6521ZM24.3478 23.6521C24.2566 23.6535 24.1663 23.6345 24.0835 23.5965C23.9965 23.567 23.9195 23.514 23.8609 23.4434C23.794 23.3813 23.7408 23.3059 23.7049 23.222C23.6689 23.1382 23.651 23.0477 23.6522 22.9564C23.6487 22.8651 23.6678 22.7743 23.7078 22.6921C23.7365 22.6052 23.7891 22.5281 23.8594 22.4695C23.918 22.3989 23.9951 22.3459 24.082 22.3164C24.2083 22.2644 24.3472 22.2512 24.481 22.2785C24.6148 22.3057 24.7375 22.3722 24.8333 22.4695C24.9037 22.5284 24.9566 22.6054 24.9864 22.6921C25.0264 22.7743 25.0455 22.8651 25.042 22.9564C25.0371 23.1394 24.9622 23.3135 24.8328 23.4429C24.7034 23.5723 24.5293 23.6472 24.3464 23.6521H24.3478ZM0.695673 9.73902C0.311478 9.73902 0 9.42761 0 9.04341V4.8695C0 4.48531 0.311478 4.17383 0.695673 4.17383H4.86958C5.25378 4.17383 5.56526 4.48531 5.56526 4.8695C5.56526 5.2537 5.25378 5.56517 4.86958 5.56517H1.39128V9.04341C1.39128 9.42761 1.07987 9.73902 0.695673 9.73902ZM4.86958 27.826H0.695673C0.311478 27.826 0 27.5145 0 27.1303V22.9564C0 22.5722 0.311478 22.2607 0.695673 22.2607C1.07987 22.2607 1.39128 22.5722 1.39128 22.9564V26.4347H4.86952C5.25371 26.4347 5.56519 26.7461 5.56519 27.1303C5.56519 27.5145 5.25378 27.826 4.86958 27.826ZM31.3043 9.73902C30.9201 9.73902 30.6087 9.42754 30.6087 9.04335V5.56511H27.1304C26.7462 5.56511 26.4347 5.25363 26.4347 4.86944C26.4347 4.48524 26.7462 4.17383 27.1304 4.17383H31.3043C31.6885 4.17383 32 4.48531 32 4.8695V9.04341C32 9.42761 31.6885 9.73902 31.3043 9.73902ZM31.3043 27.826H27.1304C26.7462 27.826 26.4347 27.5145 26.4347 27.1303C26.4347 26.7461 26.7462 26.4347 27.1304 26.4347H30.6087V22.9564C30.6087 22.5722 30.9201 22.2607 31.3043 22.2607C31.6885 22.2607 32 22.5722 32 22.9564V27.1303C32 27.5145 31.6885 27.826 31.3043 27.826Z"
+                    fill="#05164D"
+                  />
+                </svg>
+                Lens Box
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- product info ends -->
+
+      <section class="product-details">
+        <h2 class="product-details-page-section-title">Product Details</h2>
+        <div class="product-details-wrapper">
+          <div class="product-details-item-wrapper">
+            <div class="product-details-item">
+              <p>Frame Measurements</p>
+            </div>
+            <div class="product-details-item">
+              <strong>Frame Width : </strong>
+              <span>125 mm/4.9 In</span>
+            </div>
+            <div class="product-details-item">
+              <strong>Bridge : </strong>
+              <span>17 mm / 0.7 in</span>
+            </div>
+            <div class="product-details-item">
+              <strong>Lens Width : </strong>
+              <span>53 mm / 2.1 in</span>
+            </div>
+            <div class="product-details-item">
+              <strong>Lens Height : </strong>
+              <span>53 mm / 2.1 in</span>
+            </div>
+            <div class="product-details-item">
+              <strong>Temple Length : </strong>
+              <span>140 mm / 5.5 in</span>
+            </div>
+          </div>
+
+          <div class="product-details-item-description">
+            <h3>Description</h3>
+            <p>
+              Acuvue 1-Day Moist contact lenses offer exceptional quality and
+              have been crafted with precision. Acuvue’s LACREON technology
+              helps to provide and stimulate moisture, which enhances your
+              comfort. These 1-Day lenses also provide UV-Blocking to protect
+              your eyes from harmful rays. 1-Day Moist lenses also offer a
+              convenient inside-out indicator and a slight tint to the lens, so
+              you can be certain that you're applying your contact lenses the
+              right way. Professionals say that wearing a fresh pair of contact
+              lenses every day can actually help you if you suffer from
+              allergies or itchy eyes, restoring comfort every morning.
+            </p>
+            <p>Each pack contains 90 lenses.</p>
+          </div>
+        </div>
+      </section>
+      <!-- product details ends -->
+
+      <section class="product-reviews">
+        <div class="product-reviews-header">
+          <h2 class="product-details-page-section-title">Product Reviews</h2>
+          <a href="#">See all Review</a>
+        </div>
+        <div class="product-reviews-wrapper">
+          <div class="product-review-item">
+            <div class="product-review-details">
+              <div class="product-review-details-profile">
+                <div class="product-review-details-profile-info">
+                  <img
+                    src="./assets/images/product-reviews-profile-avatar.png"
+                    alt="image"
+                  />
+                  <div class="product-review-details-profile-info-name-rating">
+                    <p>Adam Williams</p>
+                    <div>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <p>25-09-2024</p>
+              </div>
+
+              <p class="product-details-page-section-desc">
+                I went into the "brick and mortar" store more out of curiosity
+                since I have ordered online and through the "try-on" program
+                before. The service was excellent in providing advice on the
+                frame. The Percey frame is fun and even better, the "clip on"
+                sunglasses give you a double benefit. The value is great!
+              </p>
+            </div>
+            <div class="product-review-photos">
+              <img
+                src="./assets/images/product-reviews1.png"
+                alt="review image"
+              />
+              <img
+                src="./assets/images/product-reviews2.png"
+                alt="review image"
+              />
+              <img
+                src="./assets/images/product-reviews3.png"
+                alt="review image"
+              />
+            </div>
+          </div>
+          <div class="product-review-item">
+            <div class="product-review-details">
+              <div class="product-review-details-profile">
+                <div class="product-review-details-profile-info">
+                  <img
+                    src="./assets/images/product-reviews-profile-avatar.png"
+                    alt="image"
+                  />
+                  <div class="product-review-details-profile-info-name-rating">
+                    <p>Adam Williams</p>
+                    <div>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="15"
+                        viewBox="0 0 16 15"
+                        fill="none"
+                      >
+                        <path
+                          d="M8 0L10.069 5.15226L15.6085 5.52786L11.3477 9.08774L12.7023 14.4721L8 11.52L3.29772 14.4721L4.65228 9.08774L0.391548 5.52786L5.931 5.15226L8 0Z"
+                          fill="#F4CC68"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <p>25-09-2024</p>
+              </div>
+
+              <p class="product-details-page-section-desc">
+                I went into the "brick and mortar" store more out of curiosity
+                since I have ordered online and through the "try-on" program
+                before. The service was excellent in providing advice on the
+                frame. The Percey frame is fun and even better, the "clip on"
+                sunglasses give you a double benefit. The value is great!
+              </p>
+            </div>
+            <div class="product-review-photos">
+              <img
+                src="./assets/images/product-reviews1.png"
+                alt="review image"
+              />
+              <img
+                src="./assets/images/product-reviews2.png"
+                alt="review image"
+              />
+              <img
+                src="./assets/images/product-reviews3.png"
+                alt="review image"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="submit-review">
+          <form class="review-submit-form">
+            <div class="tab-to-rate">
+              <span>Tap to rate</span>
+              <div class="rate">
+                <input type="radio" id="star5" name="rate" value="5" />
+                <label for="star5" title="text">5 stars</label>
+                <input type="radio" id="star4" name="rate" value="4" />
+                <label for="star4" title="text">4 stars</label>
+                <input type="radio" id="star3" name="rate" value="3" />
+                <label for="star3" title="text">3 stars</label>
+                <input type="radio" id="star2" name="rate" value="2" />
+                <label for="star2" title="text">2 stars</label>
+                <input type="radio" id="star1" name="rate" value="1" />
+                <label for="star1" title="text">1 star</label>
+              </div>
+            </div>
+
+            <div class="input-col">
+              <div class="input-item-wrapper">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  name="full-name"
+                  placeholder="Enter Name"
+                  id="name"
+                />
+              </div>
+              <div class="input-item-wrapper">
+                <label for="name">Email</label>
+                <input
+                  type="text"
+                  name="email"
+                  placeholder="Enter Email"
+                  id="name"
+                />
+              </div>
+            </div>
+
+            <div class="input-item-wrapper">
+              <label for="summary">Review Summary</label>
+              <textarea
+                name="summary"
+                id="summary"
+                placeholder="Write your Review summary"
+              ></textarea>
+            </div>
+
+            <div class="review-submit-wrapper">
+              <div class="review-upload">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="none"
+                >
+                  <path
+                    d="M4.1665 20.0003C4.1665 12.5364 4.1665 8.80448 6.48524 6.48573C8.80399 4.16699 12.5359 4.16699 19.9998 4.16699C27.4637 4.16699 31.1957 4.16699 33.5145 6.48573C35.8332 8.80448 35.8332 12.5364 35.8332 20.0003C35.8332 27.4642 35.8332 31.1962 33.5145 33.515C31.1957 35.8337 27.4637 35.8337 19.9998 35.8337C12.5359 35.8337 8.80399 35.8337 6.48524 33.515C4.1665 31.1962 4.1665 27.4642 4.1665 20.0003Z"
+                    stroke="#FFCC00"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M26.6668 12.917C27.3572 12.917 27.9168 12.3573 27.9168 11.667C27.9168 10.9766 27.3572 10.417 26.6668 10.417V12.917ZM13.3335 10.417C12.6431 10.417 12.0835 10.9766 12.0835 11.667C12.0835 12.3573 12.6431 12.917 13.3335 12.917V10.417ZM14.9349 19.4373C14.455 19.9335 14.4683 20.7248 14.9645 21.2048C15.4608 21.6847 16.2521 21.6715 16.732 21.1752L14.9349 19.4373ZM23.2683 21.1752C23.7482 21.6715 24.5395 21.6847 25.0358 21.2048C25.532 20.7248 25.5453 19.9335 25.0653 19.4373L23.2683 21.1752ZM18.7502 28.3337C18.7502 29.024 19.3098 29.5837 20.0002 29.5837C20.6905 29.5837 21.2502 29.024 21.2502 28.3337H18.7502ZM26.6668 10.417H13.3335V12.917H26.6668V10.417ZM16.732 21.1752L18.689 19.1517L16.8918 17.4137L14.9349 19.4373L16.732 21.1752ZM21.3113 19.1517L23.2683 21.1752L25.0653 19.4373L23.1085 17.4137L21.3113 19.1517ZM18.689 19.1517C19.2347 18.5873 19.5578 18.2572 19.8175 18.0523C20.0502 17.8687 20.0728 17.917 20.0002 17.917V15.417C19.2803 15.417 18.719 15.7345 18.269 16.0896C17.846 16.4233 17.3878 16.9008 16.8918 17.4137L18.689 19.1517ZM23.1085 17.4137C22.6125 16.9008 22.1543 16.4233 21.7313 16.0896C21.2813 15.7345 20.72 15.417 20.0002 15.417V17.917C19.9275 17.917 19.9502 17.8687 20.1828 18.0523C20.4425 18.2572 20.7657 18.5873 21.3113 19.1517L23.1085 17.4137ZM18.7502 16.667V28.3337H21.2502V16.667H18.7502Z"
+                    fill="#FFCC00"
+                  />
+                </svg>
+                <span>Upload your photos or Video</span>
+              </div>
+
+              <button type="submit">Submit Review</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <!-- product review ends -->
+
+      <section class="social-share">
+        <div class="social-share-top-wrapper">
+          <h2 class="product-details-page-section-title">Social share</h2>
+
+          <div class="social-icons">
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+              >
+                <path
+                  d="M32 16C32 7.16347 24.8366 3.62396e-05 16 3.62396e-05C7.16344 3.62396e-05 0 7.16347 0 16C0 23.9861 5.85097 30.6053 13.5 31.8057V20.625H9.4375V16H13.5V12.475C13.5 8.46504 15.8887 6.25004 19.5434 6.25004C21.294 6.25004 23.125 6.56254 23.125 6.56254V10.5H21.1074C19.1198 10.5 18.5 11.7334 18.5 12.9987V16H22.9375L22.2281 20.625H18.5V31.8057C26.149 30.6053 32 23.9861 32 16Z"
+                  fill="#1877F2"
+                />
+                <path
+                  d="M22.2281 20.625L22.9375 16H18.5V12.9987C18.5 11.7333 19.1198 10.5 21.1074 10.5H23.125V6.5625C23.125 6.5625 21.294 6.25 19.5434 6.25C15.8887 6.25 13.5 8.465 13.5 12.475V16H9.4375V20.625H13.5V31.8056C14.3146 31.9334 15.1495 32 16 32C16.8505 32 17.6854 31.9334 18.5 31.8056V20.625H22.2281Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13135_9579)">
+                  <path
+                    d="M16.0004 32.0008C24.8372 32.0008 32.0008 24.8372 32.0008 16.0004C32.0008 7.16362 24.8372 0 16.0004 0C7.16362 0 0 7.16362 0 16.0004C0 24.8372 7.16362 32.0008 16.0004 32.0008Z"
+                    fill="black"
+                  />
+                  <path
+                    d="M13.7738 13.303V12.4297C13.4744 12.3887 13.1702 12.363 12.8595 12.363C9.11909 12.363 6.07617 15.406 6.07617 19.1464C6.07617 21.4412 7.22319 23.472 8.9722 24.7001C7.84285 23.488 7.15014 21.8642 7.15014 20.0815C7.15014 16.3948 10.1072 13.388 13.7738 13.3022V13.303Z"
+                    fill="#25F4EE"
+                  />
+                  <path
+                    d="M13.9336 23.181C15.6023 23.181 16.9637 21.8534 17.0255 20.1999L17.0311 5.42998H19.7297C19.6735 5.12657 19.643 4.81434 19.643 4.49487H15.9571L15.9515 19.2648C15.8897 20.9191 14.5284 22.2459 12.8596 22.2459C12.3411 22.2459 11.8523 22.1159 11.4229 21.8903C11.9863 22.6705 12.9006 23.1818 13.9344 23.1818L13.9336 23.181Z"
+                    fill="#25F4EE"
+                  />
+                  <path
+                    d="M24.7705 10.4426V9.62146C23.7415 9.62146 22.7823 9.31565 21.978 8.7915C22.694 9.61344 23.6668 10.2066 24.7705 10.4426Z"
+                    fill="#25F4EE"
+                  />
+                  <path
+                    d="M21.9778 8.79102C21.1936 7.89043 20.7168 6.71452 20.7168 5.42944H19.7295C19.9896 6.83331 20.8227 8.03812 21.9778 8.79102Z"
+                    fill="#FE2C55"
+                  />
+                  <path
+                    d="M12.8595 16.0493C11.1515 16.0493 9.76123 17.4388 9.76123 19.1476C9.76123 20.3372 10.4363 21.371 11.422 21.8895C11.0543 21.3807 10.8352 20.757 10.8352 20.0827C10.8352 18.3747 12.2254 16.9844 13.9335 16.9844C14.2522 16.9844 14.558 17.0374 14.8477 17.1273V13.3652C14.5483 13.3243 14.2441 13.2986 13.9335 13.2986C13.8797 13.2986 13.8267 13.3018 13.773 13.3026V16.1922C13.484 16.1015 13.1774 16.0493 12.8587 16.0493H12.8595Z"
+                    fill="#FE2C55"
+                  />
+                  <path
+                    d="M24.7703 10.4431V13.3078C22.8591 13.3078 21.0885 12.6962 19.6428 11.6592V19.1489C19.6428 22.8893 16.5999 25.9322 12.8595 25.9322C11.4139 25.9322 10.0734 25.4763 8.97217 24.7025C10.2115 26.0325 11.9766 26.8673 13.9343 26.8673C17.6747 26.8673 20.7176 23.8244 20.7176 20.084V12.5943C22.1632 13.6321 23.9339 14.2429 25.8451 14.2429V10.5571C25.4766 10.5571 25.117 10.517 24.7711 10.4431H24.7703Z"
+                    fill="#FE2C55"
+                  />
+                  <path
+                    d="M19.6426 19.1479V11.6582C21.0882 12.696 22.8589 13.3068 24.7701 13.3068V10.4421C23.6664 10.2061 22.6936 9.61295 21.9776 8.79102C20.8226 8.03812 19.9894 6.83331 19.7293 5.42944H17.0308L17.0251 20.1994C16.9633 21.8537 15.602 23.1805 13.9333 23.1805C12.8994 23.1805 11.9852 22.67 11.4217 21.889C10.4352 21.3696 9.76098 20.3366 9.76098 19.1471C9.76098 17.439 11.1512 16.0488 12.8593 16.0488C13.1779 16.0488 13.4838 16.1017 13.7735 16.1916V13.302C10.1069 13.3879 7.1499 16.3947 7.1499 20.0814C7.1499 21.8649 7.84261 23.4879 8.97196 24.6999C10.074 25.4737 11.4137 25.9296 12.8593 25.9296C16.5997 25.9296 19.6426 22.8867 19.6426 19.1462V19.1479Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13135_9579">
+                    <rect width="32" height="32" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 28 28"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13430_14076)">
+                  <path
+                    d="M1.74966 1.90526C-0.450671 4.19076 -0.000337191 6.61859 -0.000337191 13.9943C-0.000337191 20.1193 -1.069 26.2594 4.524 27.7049C6.2705 28.1541 21.7452 28.1541 23.4893 27.7026C25.818 27.1018 27.7127 25.2129 27.9717 21.9194C28.0078 21.4598 28.0078 6.53693 27.9705 6.06793C27.6952 2.55976 25.5357 0.537928 22.6902 0.128428C22.038 0.0339282 21.9073 0.00592815 18.5613 9.48161e-05C6.69283 0.00592815 4.09116 -0.522572 1.74966 1.90526Z"
+                    fill="url(#paint0_linear_13430_14076)"
+                  />
+                  <path
+                    d="M13.9968 3.66232C9.76063 3.66232 5.73797 3.28549 4.20147 7.22882C3.5668 8.85749 3.65897 10.9727 3.65897 14.0013C3.65897 16.659 3.5738 19.1568 4.20147 20.7727C5.73447 24.7183 9.7898 24.3403 13.9945 24.3403C18.051 24.3403 22.2335 24.7627 23.7886 20.7727C24.4245 19.1277 24.3311 17.044 24.3311 14.0013C24.3311 9.96232 24.554 7.35482 22.5951 5.39715C20.6118 3.41382 17.9296 3.66232 13.9921 3.66232H13.9968ZM13.0705 5.52549C21.9068 5.51149 23.0315 4.52916 22.4108 18.1757C22.1903 23.0022 18.5153 22.4725 13.998 22.4725C5.7613 22.4725 5.52447 22.2368 5.52447 13.9967C5.52447 5.66082 6.1778 5.53015 13.0705 5.52315V5.52549ZM19.5151 7.24165C19.1862 7.24165 18.8708 7.37231 18.6382 7.60489C18.4056 7.83747 18.275 8.15291 18.275 8.48182C18.275 8.81073 18.4056 9.12617 18.6382 9.35875C18.8708 9.59133 19.1862 9.72199 19.5151 9.72199C19.844 9.72199 20.1595 9.59133 20.3921 9.35875C20.6246 9.12617 20.7553 8.81073 20.7553 8.48182C20.7553 8.15291 20.6246 7.83747 20.3921 7.60489C20.1595 7.37231 19.844 7.24165 19.5151 7.24165ZM13.9968 8.69182C13.2996 8.6919 12.6093 8.82929 11.9652 9.09616C11.3211 9.36303 10.7359 9.75415 10.243 10.2472C9.24749 11.2429 8.68831 12.5933 8.68847 14.0013C8.68862 15.4093 9.2481 16.7596 10.2438 17.7551C11.2395 18.7506 12.59 19.3098 13.998 19.3097C15.406 19.3095 16.7563 18.75 17.7518 17.7543C18.7473 16.7586 19.3065 15.4082 19.3063 14.0002C19.3061 12.5921 18.7467 11.2419 17.7509 10.2464C16.7552 9.25085 15.4048 8.69167 13.9968 8.69182ZM13.9968 10.555C18.5526 10.555 18.5585 17.4477 13.9968 17.4477C9.44213 17.4477 9.43513 10.555 13.9968 10.555Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <linearGradient
+                    id="paint0_linear_13430_14076"
+                    x1="1.80335"
+                    y1="26.2117"
+                    x2="27.8264"
+                    y2="3.68906"
+                    gradientUnits="userSpaceOnUse"
+                  >
+                    <stop stop-color="#FFDD55" />
+                    <stop offset="0.5" stop-color="#FF543E" />
+                    <stop offset="1" stop-color="#C837AB" />
+                  </linearGradient>
+                  <clipPath id="clip0_13430_14076">
+                    <rect width="28" height="28" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+              >
+                <path
+                  d="M24.8215 19.643C23.9949 19.6432 23.1803 19.8414 22.446 20.2209C21.7116 20.6004 21.0788 21.1503 20.6005 21.8245L12.1105 17.58C12.2705 17.0815 12.357 16.5505 12.357 16C12.357 15.4495 12.2705 14.918 12.1105 14.4195L20.6 10.175C21.0781 10.8494 21.7109 11.3995 22.4453 11.7791C23.1796 12.1587 23.9943 12.3569 24.821 12.357C27.677 12.357 30 10.034 30 7.1785C30 4.323 27.677 2 24.8215 2C21.966 2 19.643 4.323 19.643 7.1785C19.643 7.5815 19.6895 7.974 19.777 8.3505L11.1405 12.6685C10.6551 12.0899 10.0488 11.6248 9.36431 11.3057C8.67982 10.9866 7.93372 10.8213 7.1785 10.8215C4.323 10.8215 2 13.1445 2 16C2 18.8555 4.323 21.1785 7.1785 21.1785C8.7665 21.1785 10.19 20.46 11.1405 19.331L19.7765 23.6495C19.6873 24.0338 19.6423 24.427 19.6425 24.8215C19.643 27.677 21.966 30 24.8215 30C27.677 30 30 27.677 30 24.8215C30 21.966 27.677 19.643 24.8215 19.643ZM24.8215 4C26.574 4 28 5.426 28 7.1785C28 8.931 26.574 10.357 24.8215 10.357C23.069 10.357 21.6435 8.931 21.6435 7.1785C21.6435 5.426 23.069 4 24.8215 4ZM7.1785 19.1785C6.33579 19.1776 5.52787 18.8424 4.93198 18.2465C4.3361 17.6506 4.00093 16.8427 4 16C4 14.2475 5.426 12.8215 7.1785 12.8215C8.931 12.8215 10.357 14.2475 10.357 16C10.3561 16.8427 10.0209 17.6506 9.42502 18.2465C8.82913 18.8424 8.02121 19.1776 7.1785 19.1785ZM24.8215 28C23.069 28 21.6435 26.574 21.6435 24.8215C21.6435 23.069 23.0695 21.6435 24.8215 21.6435C25.6641 21.6444 26.472 21.9795 27.0678 22.5753C27.6637 23.1711 27.9989 23.9789 28 24.8215C27.9989 25.6642 27.6637 26.472 27.0679 27.0679C26.472 27.6637 25.6642 27.9989 24.8215 28Z"
+                  fill="black"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <p class="product-details-page-section-desc">
+          Share your review at social media platform and get 10% discount for
+          all products.
+        </p>
+      </section>
+      <!-- social share ends -->
+
+      <section class="more-product-like-this">
+        <div class="glass-item">
+          <div class="glass-item-image">
+            <img src="./assets/images/eye-glass2.png" alt="image" />
+
+            <div class="add-to-favourite">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_14566_40)">
+                  <path
+                    d="M12.1865 20.9664C12.1187 21.0059 12.0571 21.0415 12.0022 21.073C11.947 21.0409 11.885 21.0046 11.8167 20.9643C11.4946 20.774 11.0329 20.4942 10.4781 20.1379C9.36722 19.4245 7.88953 18.4085 6.41508 17.1956C4.93741 15.9799 3.48247 14.5822 2.4019 13.1083C1.31597 11.6271 0.653333 10.1307 0.653333 8.70411C0.653333 5.45964 3.28349 2.82942 6.52802 2.82944L6.53311 2.8294C7.50932 2.82179 8.47172 3.06026 9.33143 3.52279C10.1911 3.98532 10.9205 4.65701 11.4521 5.47582L11.9968 6.31496L12.5461 5.47876C13.0821 4.66274 13.813 3.99318 14.6728 3.53061C15.5323 3.06817 16.4936 2.82718 17.4696 2.82942C20.7084 2.84562 23.3301 5.46698 23.3467 8.70571C23.3462 10.1577 22.6819 11.6661 21.5976 13.1495C20.5175 14.6271 19.0632 16.0213 17.5862 17.2306C16.1123 18.4372 14.6351 19.4439 13.5246 20.1497C12.97 20.5022 12.5084 20.7786 12.1865 20.9664Z"
+                    stroke="#05164D"
+                    stroke-width="1.30667"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_14566_40">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="glass-item-content-top">
+            <h3>Ray- Ban MS2568</h3>
+            <div class="glass-item-colors">
+              <span>colors: </span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#989898" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#A26400" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#333333" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#BCA3F6" />
+              </svg>
+            </div>
+          </div>
+          <div class="glass-item-content-bottom">
+            <div class="glass-item-price">
+              <p>$90</p>
+              <span>$100</span>
+            </div>
+            <div class="try-home">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="17"
+                viewBox="0 0 24 17"
+                fill="none"
+              >
+                <path
+                  d="M23.7509 2.28725C23.675 2.24221 23.5887 2.21768 23.5005 2.21608C23.4122 2.21447 23.3251 2.23584 23.2476 2.27809L17.741 5.28486V3.48079C17.7394 2.0773 16.6021 0.939992 15.1986 0.938416H2.54237C1.13888 0.939992 0.00157627 2.0773 0 3.48079V13.5192C0.00157627 14.9226 1.13888 16.06 2.54237 16.0616H15.1986C16.6021 16.06 17.7394 14.9226 17.741 13.5192V11.7479L23.2478 14.7546C23.3253 14.7969 23.4124 14.8183 23.5006 14.8167C23.5888 14.8151 23.6751 14.7906 23.751 14.7456C23.8269 14.7006 23.8897 14.6366 23.9334 14.5599C23.9771 14.4832 24 14.3965 24 14.3082V2.72443C24 2.63621 23.977 2.54952 23.9334 2.47286C23.8897 2.39621 23.8268 2.33224 23.7509 2.28725ZM16.7236 13.5194C16.7229 14.3615 16.0404 15.0438 15.1982 15.0448H2.54237C1.70019 15.0438 1.01797 14.3615 1.01695 13.5194V3.48079C1.01797 2.63881 1.70024 1.95638 2.54237 1.95536H15.1986C16.0406 1.95638 16.723 2.63881 16.724 3.48079L16.7236 13.5194ZM22.983 13.4515L17.741 10.5893V6.44347L22.983 3.58147V13.4515Z"
+                  fill="#05164D"
+                />
+              </svg>
+              <span>Try At Home</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-item">
+          <div class="glass-item-image">
+            <img src="./assets/images/eye-glass2.png" alt="image" />
+
+            <div class="add-to-favourite">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_14566_40)">
+                  <path
+                    d="M12.1865 20.9664C12.1187 21.0059 12.0571 21.0415 12.0022 21.073C11.947 21.0409 11.885 21.0046 11.8167 20.9643C11.4946 20.774 11.0329 20.4942 10.4781 20.1379C9.36722 19.4245 7.88953 18.4085 6.41508 17.1956C4.93741 15.9799 3.48247 14.5822 2.4019 13.1083C1.31597 11.6271 0.653333 10.1307 0.653333 8.70411C0.653333 5.45964 3.28349 2.82942 6.52802 2.82944L6.53311 2.8294C7.50932 2.82179 8.47172 3.06026 9.33143 3.52279C10.1911 3.98532 10.9205 4.65701 11.4521 5.47582L11.9968 6.31496L12.5461 5.47876C13.0821 4.66274 13.813 3.99318 14.6728 3.53061C15.5323 3.06817 16.4936 2.82718 17.4696 2.82942C20.7084 2.84562 23.3301 5.46698 23.3467 8.70571C23.3462 10.1577 22.6819 11.6661 21.5976 13.1495C20.5175 14.6271 19.0632 16.0213 17.5862 17.2306C16.1123 18.4372 14.6351 19.4439 13.5246 20.1497C12.97 20.5022 12.5084 20.7786 12.1865 20.9664Z"
+                    stroke="#05164D"
+                    stroke-width="1.30667"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_14566_40">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="glass-item-content-top">
+            <h3>Ray- Ban MS2568</h3>
+            <div class="glass-item-colors">
+              <span>colors: </span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#989898" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#A26400" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#333333" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#BCA3F6" />
+              </svg>
+            </div>
+          </div>
+          <div class="glass-item-content-bottom">
+            <div class="glass-item-price">
+              <p>$90</p>
+              <span>$100</span>
+            </div>
+            <div class="try-home">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="17"
+                viewBox="0 0 24 17"
+                fill="none"
+              >
+                <path
+                  d="M23.7509 2.28725C23.675 2.24221 23.5887 2.21768 23.5005 2.21608C23.4122 2.21447 23.3251 2.23584 23.2476 2.27809L17.741 5.28486V3.48079C17.7394 2.0773 16.6021 0.939992 15.1986 0.938416H2.54237C1.13888 0.939992 0.00157627 2.0773 0 3.48079V13.5192C0.00157627 14.9226 1.13888 16.06 2.54237 16.0616H15.1986C16.6021 16.06 17.7394 14.9226 17.741 13.5192V11.7479L23.2478 14.7546C23.3253 14.7969 23.4124 14.8183 23.5006 14.8167C23.5888 14.8151 23.6751 14.7906 23.751 14.7456C23.8269 14.7006 23.8897 14.6366 23.9334 14.5599C23.9771 14.4832 24 14.3965 24 14.3082V2.72443C24 2.63621 23.977 2.54952 23.9334 2.47286C23.8897 2.39621 23.8268 2.33224 23.7509 2.28725ZM16.7236 13.5194C16.7229 14.3615 16.0404 15.0438 15.1982 15.0448H2.54237C1.70019 15.0438 1.01797 14.3615 1.01695 13.5194V3.48079C1.01797 2.63881 1.70024 1.95638 2.54237 1.95536H15.1986C16.0406 1.95638 16.723 2.63881 16.724 3.48079L16.7236 13.5194ZM22.983 13.4515L17.741 10.5893V6.44347L22.983 3.58147V13.4515Z"
+                  fill="#05164D"
+                />
+              </svg>
+              <span>Try At Home</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-item">
+          <div class="glass-item-image">
+            <img src="./assets/images/eye-glass2.png" alt="image" />
+
+            <div class="add-to-favourite">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_14566_40)">
+                  <path
+                    d="M12.1865 20.9664C12.1187 21.0059 12.0571 21.0415 12.0022 21.073C11.947 21.0409 11.885 21.0046 11.8167 20.9643C11.4946 20.774 11.0329 20.4942 10.4781 20.1379C9.36722 19.4245 7.88953 18.4085 6.41508 17.1956C4.93741 15.9799 3.48247 14.5822 2.4019 13.1083C1.31597 11.6271 0.653333 10.1307 0.653333 8.70411C0.653333 5.45964 3.28349 2.82942 6.52802 2.82944L6.53311 2.8294C7.50932 2.82179 8.47172 3.06026 9.33143 3.52279C10.1911 3.98532 10.9205 4.65701 11.4521 5.47582L11.9968 6.31496L12.5461 5.47876C13.0821 4.66274 13.813 3.99318 14.6728 3.53061C15.5323 3.06817 16.4936 2.82718 17.4696 2.82942C20.7084 2.84562 23.3301 5.46698 23.3467 8.70571C23.3462 10.1577 22.6819 11.6661 21.5976 13.1495C20.5175 14.6271 19.0632 16.0213 17.5862 17.2306C16.1123 18.4372 14.6351 19.4439 13.5246 20.1497C12.97 20.5022 12.5084 20.7786 12.1865 20.9664Z"
+                    stroke="#05164D"
+                    stroke-width="1.30667"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_14566_40">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="glass-item-content-top">
+            <h3>Ray- Ban MS2568</h3>
+            <div class="glass-item-colors">
+              <span>colors: </span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#989898" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#A26400" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#333333" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#BCA3F6" />
+              </svg>
+            </div>
+          </div>
+          <div class="glass-item-content-bottom">
+            <div class="glass-item-price">
+              <p>$90</p>
+              <span>$100</span>
+            </div>
+            <div class="try-home">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="17"
+                viewBox="0 0 24 17"
+                fill="none"
+              >
+                <path
+                  d="M23.7509 2.28725C23.675 2.24221 23.5887 2.21768 23.5005 2.21608C23.4122 2.21447 23.3251 2.23584 23.2476 2.27809L17.741 5.28486V3.48079C17.7394 2.0773 16.6021 0.939992 15.1986 0.938416H2.54237C1.13888 0.939992 0.00157627 2.0773 0 3.48079V13.5192C0.00157627 14.9226 1.13888 16.06 2.54237 16.0616H15.1986C16.6021 16.06 17.7394 14.9226 17.741 13.5192V11.7479L23.2478 14.7546C23.3253 14.7969 23.4124 14.8183 23.5006 14.8167C23.5888 14.8151 23.6751 14.7906 23.751 14.7456C23.8269 14.7006 23.8897 14.6366 23.9334 14.5599C23.9771 14.4832 24 14.3965 24 14.3082V2.72443C24 2.63621 23.977 2.54952 23.9334 2.47286C23.8897 2.39621 23.8268 2.33224 23.7509 2.28725ZM16.7236 13.5194C16.7229 14.3615 16.0404 15.0438 15.1982 15.0448H2.54237C1.70019 15.0438 1.01797 14.3615 1.01695 13.5194V3.48079C1.01797 2.63881 1.70024 1.95638 2.54237 1.95536H15.1986C16.0406 1.95638 16.723 2.63881 16.724 3.48079L16.7236 13.5194ZM22.983 13.4515L17.741 10.5893V6.44347L22.983 3.58147V13.4515Z"
+                  fill="#05164D"
+                />
+              </svg>
+              <span>Try At Home</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-item">
+          <div class="glass-item-image">
+            <img src="./assets/images/eye-glass2.png" alt="image" />
+
+            <div class="add-to-favourite">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_14566_40)">
+                  <path
+                    d="M12.1865 20.9664C12.1187 21.0059 12.0571 21.0415 12.0022 21.073C11.947 21.0409 11.885 21.0046 11.8167 20.9643C11.4946 20.774 11.0329 20.4942 10.4781 20.1379C9.36722 19.4245 7.88953 18.4085 6.41508 17.1956C4.93741 15.9799 3.48247 14.5822 2.4019 13.1083C1.31597 11.6271 0.653333 10.1307 0.653333 8.70411C0.653333 5.45964 3.28349 2.82942 6.52802 2.82944L6.53311 2.8294C7.50932 2.82179 8.47172 3.06026 9.33143 3.52279C10.1911 3.98532 10.9205 4.65701 11.4521 5.47582L11.9968 6.31496L12.5461 5.47876C13.0821 4.66274 13.813 3.99318 14.6728 3.53061C15.5323 3.06817 16.4936 2.82718 17.4696 2.82942C20.7084 2.84562 23.3301 5.46698 23.3467 8.70571C23.3462 10.1577 22.6819 11.6661 21.5976 13.1495C20.5175 14.6271 19.0632 16.0213 17.5862 17.2306C16.1123 18.4372 14.6351 19.4439 13.5246 20.1497C12.97 20.5022 12.5084 20.7786 12.1865 20.9664Z"
+                    stroke="#05164D"
+                    stroke-width="1.30667"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_14566_40">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="glass-item-content-top">
+            <h3>Ray- Ban MS2568</h3>
+            <div class="glass-item-colors">
+              <span>colors: </span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#989898" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#A26400" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#333333" />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <circle cx="7" cy="7" r="7" fill="#BCA3F6" />
+              </svg>
+            </div>
+          </div>
+          <div class="glass-item-content-bottom">
+            <div class="glass-item-price">
+              <p>$90</p>
+              <span>$100</span>
+            </div>
+            <div class="try-home">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="17"
+                viewBox="0 0 24 17"
+                fill="none"
+              >
+                <path
+                  d="M23.7509 2.28725C23.675 2.24221 23.5887 2.21768 23.5005 2.21608C23.4122 2.21447 23.3251 2.23584 23.2476 2.27809L17.741 5.28486V3.48079C17.7394 2.0773 16.6021 0.939992 15.1986 0.938416H2.54237C1.13888 0.939992 0.00157627 2.0773 0 3.48079V13.5192C0.00157627 14.9226 1.13888 16.06 2.54237 16.0616H15.1986C16.6021 16.06 17.7394 14.9226 17.741 13.5192V11.7479L23.2478 14.7546C23.3253 14.7969 23.4124 14.8183 23.5006 14.8167C23.5888 14.8151 23.6751 14.7906 23.751 14.7456C23.8269 14.7006 23.8897 14.6366 23.9334 14.5599C23.9771 14.4832 24 14.3965 24 14.3082V2.72443C24 2.63621 23.977 2.54952 23.9334 2.47286C23.8897 2.39621 23.8268 2.33224 23.7509 2.28725ZM16.7236 13.5194C16.7229 14.3615 16.0404 15.0438 15.1982 15.0448H2.54237C1.70019 15.0438 1.01797 14.3615 1.01695 13.5194V3.48079C1.01797 2.63881 1.70024 1.95638 2.54237 1.95536H15.1986C16.0406 1.95638 16.723 2.63881 16.724 3.48079L16.7236 13.5194ZM22.983 13.4515L17.741 10.5893V6.44347L22.983 3.58147V13.4515Z"
+                  fill="#05164D"
+                />
+              </svg>
+              <span>Try At Home</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container my-container">
+        <!-- About Section -->
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img src="./assets/images/logo.png" alt="Freye Logo" />
+          </div>
+          <p>
+            Find the ideal blend of style and comfort with our collection of
+            eyewear glasses. From sleek, minimalist frames to bold, statement
+            designs, we have options to suit every look and lifestyle. Whether
+            you need prescription glasses,
+          </p>
+          <div class="social-media">
+            <p>Follow Us:</p>
+            <div class="social-media-icons-wrapper">
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                >
+                  <path
+                    d="M8.2875 11.2125L6.9 12.6C6.6075 12.8925 6.1425 12.8925 5.8425 12.6075C5.76 12.525 5.6775 12.45 5.595 12.3675C4.8225 11.5875 4.125 10.77 3.5025 9.915C2.8875 9.06 2.3925 8.205 2.0325 7.3575C1.68 6.5025 1.5 5.685 1.5 4.905C1.5 4.395 1.59 3.9075 1.77 3.4575C1.95 3 2.235 2.58 2.6325 2.205C3.1125 1.7325 3.6375 1.5 4.1925 1.5C4.4025 1.5 4.6125 1.545 4.8 1.635C4.995 1.725 5.1675 1.86 5.3025 2.055L7.0425 4.5075C7.1775 4.695 7.275 4.8675 7.3425 5.0325C7.41 5.19 7.4475 5.3475 7.4475 5.49C7.4475 5.67 7.395 5.85 7.29 6.0225C7.1925 6.195 7.05 6.375 6.87 6.555L6.3 7.1475C6.2175 7.23 6.18 7.3275 6.18 7.4475C6.18 7.5075 6.1875 7.56 6.2025 7.62C6.225 7.68 6.2475 7.725 6.2625 7.77C6.3975 8.0175 6.63 8.34 6.96 8.73C7.2975 9.12 7.6575 9.5175 8.0475 9.915C8.1225 9.99 8.205 10.065 8.28 10.14C8.58 10.4325 8.5875 10.9125 8.2875 11.2125Z"
+                  />
+                  <path
+                    d="M16.4775 13.7473C16.4775 13.9573 16.44 14.1748 16.365 14.3848C16.3425 14.4448 16.32 14.5048 16.29 14.5648C16.1625 14.8348 15.9975 15.0898 15.78 15.3298C15.4125 15.7348 15.0075 16.0273 14.55 16.2148C14.5425 16.2148 14.535 16.2223 14.5275 16.2223C14.085 16.4023 13.605 16.4998 13.0875 16.4998C12.3225 16.4998 11.505 16.3198 10.6425 15.9523C9.77995 15.5848 8.91745 15.0898 8.06245 14.4673C7.76995 14.2498 7.47745 14.0323 7.19995 13.7998L9.65245 11.3473C9.86245 11.5048 10.05 11.6248 10.2075 11.7073C10.245 11.7223 10.29 11.7448 10.3425 11.7673C10.4025 11.7898 10.4625 11.7973 10.53 11.7973C10.6575 11.7973 10.755 11.7523 10.8375 11.6698L11.4075 11.1073C11.595 10.9198 11.775 10.7773 11.9475 10.6873C12.12 10.5823 12.2925 10.5298 12.48 10.5298C12.6225 10.5298 12.7725 10.5598 12.9375 10.6273C13.1025 10.6948 13.275 10.7923 13.4625 10.9198L15.945 12.6823C16.14 12.8173 16.275 12.9748 16.3575 13.1623C16.4325 13.3498 16.4775 13.5373 16.4775 13.7473Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                >
+                  <path
+                    d="M4.34227 2.17562C4.34227 3.37718 3.37022 4.35124 2.17113 4.35124C0.97205 4.35124 0 3.37718 0 2.17562C0 0.974058 0.97205 0 2.17113 0C3.37022 0 4.34227 0.974058 4.34227 2.17562Z"
+                  />
+                  <path d="M0.296907 5.95041H4.00825V18H0.296907V5.95041Z" />
+                  <path
+                    d="M9.98351 5.95041H6.27217V18H9.98351C9.98351 18 9.98351 14.2066 9.98351 11.8348C9.98351 10.4112 10.4372 8.9814 12.2474 8.9814C14.2932 8.9814 14.2809 10.8444 14.2714 12.2877C14.2589 14.1743 14.2887 16.0995 14.2887 18H18V11.6405C17.9686 7.57977 16.981 5.70868 13.732 5.70868C11.8025 5.70868 10.6065 6.64722 9.98351 7.49635V5.95041Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="18"
+                  viewBox="0 0 10 18"
+                >
+                  <path
+                    d="M8.60953 8.50261L9.04006 5.76699H6.34672V3.99253C6.34672 3.24395 6.72227 2.51382 7.92861 2.51382H9.15388V0.184839C9.15388 0.184839 8.04239 0 6.98022 0C4.76108 0 3.31196 1.3105 3.31196 3.682V5.76699H0.846191V8.50261H3.31196V18H6.34672V8.50261H8.60953Z"
+                  />
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="18"
+                  viewBox="0 0 20 18"
+                >
+                  <g clip-path="url(#clip0_13091_2404)">
+                    <path
+                      d="M15.72 0H18.76L12.12 7.64L19.96 18H13.8L9.00004 11.72L3.48004 18H0.440039L7.56004 9.84L0.0400391 0H6.36004L10.72 5.76L15.72 0ZM14.64 16.16H16.32L5.44004 1.72H3.60004L14.64 16.16Z"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_13091_2404">
+                      <rect
+                        width="19.92"
+                        height="18"
+                        transform="translate(0.0400391)"
+                      />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categories Section -->
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Section -->
+        <div class="footer-section">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <!-- Pages Section -->
+        <div class="footer-section">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="#">Men's Eyewear</a></li>
+            <li><a href="#">Women's Eyewear</a></li>
+            <li><a href="#">Kid's Glasses</a></li>
+            <li><a href="#">Computer Glasses</a></li>
+            <li><a href="#">Contact Lenses</a></li>
+            <li><a href="#">Sunglasses</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Signup Section -->
+        <div class="footer-section newsletter">
+          <h3>Newsletter Signup</h3>
+          <p>Get the inside scoop on new frames, events, and more</p>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Email address" />
+            <button type="button">Sent</button>
+          </div>
+          <div class="payment-methods">
+            <p>We Accept:</p>
+            <img src="./assets/images/cards.png" alt="cards image" />
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom my-container">
+        <p>©2024 All rights reserved. Made by <a href="#">FREYE.COM</a></p>
+      </div>
+    </footer>
+
+    <!-- notification modal start -->
+    <div
+      class="modal fade"
+      id="notificationModal"
+      tabindex="-1"
+      aria-labelledby="notificationModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="notificationModalLabel">
+              Notification
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="notification-content">
+              <div class="notification-item unread">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+                <span class="read-indicator"></span>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- notification modal end -->
+
+    <!-- ==== All Js Links ==== -->
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

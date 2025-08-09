@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1 , maximum-scale=1"
+    />
+    <title>FahadRazooki</title>
+
+    <!-- ==== All Css Links ==== -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/plugins/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/aos.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/owl.theme.default.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/magnific-popup.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./assets/css/plugins/nice-select.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/plugins/all.min.css" />
+    <link rel="stylesheet" href="./assets/css/plugins/fontawesome.min.css" />
+
+    <!-- All custom CSS Links -->
+    <link rel="stylesheet" type="text/css" href="./assets/css/common.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/home.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/eyeglass.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/step-form.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="navbar-wrapper my-container">
+          <div class="logo">
+            <img src="./assets/images/logo.png" alt="Logo" />
+          </div>
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li>
+              <div class="dropdown-container">
+                <button class="dropdown-button">Shop</button>
+                <div class="dropdown-menu">
+                  <a href="./eyeglass.html">Eyeglass</a>
+                  <a href="./sunglass.html">Sunglass</a>
+                  <a href="./contact-lense.html">Contact Lenses</a>
+                </div>
+              </div>
+            </li>
+            <li><a href="./accessories.html" class="active">Accessories</a></li>
+            <li><a href="./subscription-summary.html">Subscription</a></li>
+            <li><a href="#">Brand</a></li>
+            <li><a href="./appointment.html">Appointment</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+          <div class="search-cart">
+            <div class="search-bar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15494)">
+                  <path
+                    d="M11.6667 11.6667L14.6667 14.6667"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13.3333 7.33331C13.3333 4.01961 10.6471 1.33331 7.33334 1.33331C4.01964 1.33331 1.33334 4.01961 1.33334 7.33331C1.33334 10.647 4.01964 13.3333 7.33334 13.3333C10.6471 13.3333 13.3333 10.647 13.3333 7.33331Z"
+                    stroke="#05164D"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15494">
+                    <rect width="16" height="16" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+              <input type="text" placeholder="I'm Searching For..." />
+            </div>
+            <span class="icon"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="21"
+                height="22"
+                viewBox="0 0 21 22"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_13170_15499)">
+                  <path
+                    d="M10.5 19.1833C10.201 19.1833 9.9128 19.075 9.68816 18.8782C8.83979 18.1364 8.0219 17.4393 7.30027 16.8244L7.29658 16.8212C5.18092 15.0183 3.35396 13.4613 2.08281 11.9275C0.661868 10.213 0 8.58718 0 6.81116C0 5.08564 0.59169 3.4937 1.66593 2.32845C2.753 1.14942 4.24462 0.500061 5.86649 0.500061C7.07871 0.500061 8.18884 0.88331 9.16603 1.63906C9.65916 2.02051 10.1061 2.48739 10.5 3.03195C10.8939 2.48739 11.3408 2.02051 11.8341 1.63906C12.8113 0.88331 13.9214 0.500061 15.1336 0.500061C16.7553 0.500061 18.2471 1.14942 19.3342 2.32845C20.4084 3.4937 21 5.08564 21 6.81116C21 8.58714 20.3383 10.2129 18.9173 11.9274C17.6461 13.4613 15.8193 15.0181 13.704 16.8209C12.9811 17.4368 12.1619 18.135 11.3116 18.8786C11.0869 19.0751 10.7985 19.1834 10.5 19.1833ZM5.86649 1.7302C4.59231 1.7302 3.42176 2.23875 2.5702 3.16222C1.706 4.09967 1.22997 5.39551 1.22997 6.81116C1.22997 8.30487 1.78512 9.64074 3.02986 11.1427C4.23293 12.5944 6.02239 14.1193 8.09434 15.8851L8.09815 15.8883C8.82248 16.5056 9.64362 17.2054 10.4982 17.9527C11.3579 17.204 12.1803 16.503 12.9061 15.8847C14.9779 14.119 16.7672 12.5944 17.9703 11.1427C19.2148 9.64074 19.77 8.30487 19.77 6.81116C19.77 5.39547 19.294 4.09963 18.4298 3.16222C17.5784 2.23875 16.4077 1.7302 15.1336 1.7302C14.2002 1.7302 13.3432 2.02695 12.5865 2.61203C11.9121 3.13371 11.4424 3.79316 11.1669 4.25458C11.0253 4.49186 10.7761 4.63348 10.5 4.63348C10.2239 4.63348 9.97461 4.49186 9.83298 4.25458C9.55777 3.79316 9.08798 3.13371 8.41344 2.61203C7.65678 2.02695 6.79976 1.7302 5.86649 1.7302Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_13170_15499">
+                    <rect
+                      width="21"
+                      height="21"
+                      fill="white"
+                      transform="translate(0 0.5)"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+            </span>
+            <span class="icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22px"
+                height="22px"
+                viewBox="0 0 576 512"
+                fill="white"
+              >
+                <path
+                  d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"
+                />
+              </svg>
+            </span>
+            <span
+              class="icon"
+              data-bs-toggle="modal"
+              data-bs-target="#notificationModal"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M2.52992 14.7696C2.31727 16.1636 3.268 17.1312 4.43205 17.6134C8.89481 19.4622 15.1052 19.4622 19.5679 17.6134C20.732 17.1312 21.6827 16.1636 21.4701 14.7696C21.3394 13.9129 20.6932 13.1995 20.2144 12.5029C19.5873 11.5793 19.525 10.5718 19.5249 9.5C19.5249 5.35786 16.1559 2 12 2C7.84413 2 4.47513 5.35786 4.47513 9.5C4.47503 10.5718 4.41272 11.5793 3.78561 12.5029C3.30684 13.1995 2.66061 13.9129 2.52992 14.7696Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 19C8.45849 20.7252 10.0755 22 12 22C13.9245 22 15.5415 20.7252 16 19"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="icon"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="24"
+                viewBox="0 0 22 24"
+                fill="none"
+              >
+                <path
+                  d="M2.75 22H19.25C19.25 17.5817 15.5564 14 11 14C6.44365 14 2.75 17.5817 2.75 22Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M15.125 6.5C15.125 8.98528 13.2782 11 11 11C8.72183 11 6.875 8.98528 6.875 6.5C6.875 4.01472 8.72183 2 11 2C13.2782 2 15.125 4.01472 15.125 6.5Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+          </div>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <aside class="mobile-nav">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./eyeglass.html">Eyeglass</a></li>
+        <li><a href="./sunglass.html">Sunglass</a></li>
+        <li><a href="./contact-lense.html">Contact Lenses</a></li>
+        <li><a href="./accessories.html">Accessories</a></li>
+        <li><a href="./subscription-summary.html">Subscription</a></li>
+        <li><a href="#">Brand</a></li>
+        <li><a href="./appointment.html">Appointment</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </aside>
+
+    <section>
+      <form class="my-container py-5">
+        <!-- step 2 start -->
+        <div id="product-step-1">
+          <input
+            type="hidden"
+            id="prescription-type"
+            value="step-2-first-item"
+            name="prescription-type"
+          />
+          <div class="steps-progress-container">
+            <div style="width: 66.6%" class="completed-steps"></div>
+            <div class="step-round-container">
+              <div class="step-round step-round-active"></div>
+              <div class="step-round step-round-active"></div>
+              <div class="step-round"></div>
+              <div class="step-round"></div>
+            </div>
+          </div>
+          <div class="step-title-container">
+            <div class="step-title">Usage</div>
+            <div class="step-title">Prescription</div>
+            <div class="step-title">Lenses</div>
+            <div class="step-title">Upgrades</div>
+          </div>
+          <div class="step-content-container">
+            <div class="img-content">
+              <img
+                src="./assets/images/choose-product-step-img.png"
+                alt="photo"
+              />
+            </div>
+            <div class="text-content">
+              <div class="step-title">
+                How do you want to add your prescription?
+              </div>
+              <div class="step-options">
+                <div id="step-2-first-item" class="item step-option-active">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Fill it Out Online</div>
+                    <div class="text">
+                      Fill it manually according to your printed prescription
+                    </div>
+                  </div>
+                  <div class="ms-auto">
+                    <img src="./assets/images/step-edit.png" alt="" />
+                  </div>
+                </div>
+
+                <!-- <div id="step-image-upload" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Upload Image</div>
+                    <div class="text">Upload your prescription as an image</div>
+                  </div>
+                  <div class="ms-auto">
+                    <img
+                      id="step-file-icon"
+                      src="./assets/images/step-upload.png"
+                      alt=""
+                    />
+                    <div class="uploaded-step-image">
+                      <img id="uploaded-img" style="display: none" />
+                      <button
+                        type="button"
+                        id="step-img-delete-btn"
+                        style="display: none"
+                      >
+                        x
+                      </button>
+                    </div>
+                  </div>
+                  <input
+                    type="file"
+                    id="file-input"
+                    style="display: none"
+                    accept="image/*"
+                  />
+                </div> -->
+
+                <div id="used-save-prescription" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Used save prescription</div>
+                    <div class="text">Upload your prescription as an image</div>
+                  </div>
+                  <div class="ms-auto">
+                    <img src="./assets/images/step-add.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <div class="step-actions">
+                <a href="" class="cancel-btn">Back</a>
+                <a id="product-first-step-next-btn" class="next-btn">Next</a> 
+                <button
+                  type="submit"
+                  id="product-second-step-submit-btn"
+                  class="next-btn"
+                >
+                  Submit
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- step 2 end -->
+
+        <!-- step 1 start -->
+        <div id="product-step-2">
+          <input
+            type="hidden"
+            id="reason-of-glass"
+            value=""
+            name="reason-of-glass"
+          />
+          <div class="steps-progress-container">
+            <div style="width: 33.3%" class="completed-steps"></div>
+            <div class="step-round-container">
+              <div class="step-round step-round-active"></div>
+              <div class="step-round"></div>
+              <div class="step-round"></div>
+              <div class="step-round"></div>
+            </div>
+          </div>
+          <div class="step-title-container">
+            <div class="step-title">Usage</div>
+            <div class="step-title">Prescription</div>
+            <div class="step-title">Lenses</div>
+            <div class="step-title">Upgrades</div>
+          </div>
+          <div class="step-content-container">
+            <div class="img-content">
+              <img
+                src="./assets/images/choose-product-step-img.png"
+                alt="photo"
+              />
+            </div>
+            <div class="text-content">
+              <div class="step-title">What do you use your glasses for?</div>
+              <div class="step-options">
+                <div id="Single Vision (Distance)" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Single Vision (Distance)</div>
+                    <div class="text">
+                      For general use lenses, particularly designed for common
+                      prescriptions and distance vision Sharp.
+                    </div>
+                  </div>
+                </div>
+                <div id="Reading" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Reading</div>
+                    <div class="text">
+                      For general use lenses, particularly designed for common
+                      prescriptions and distance vision.
+                    </div>
+                  </div>
+                </div>
+                <div id="Bifocal & Progressive" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Bifocal & Progressive</div>
+                    <div class="text">
+                      For general use lenses, particularly designed for common
+                      prescriptions and distance vision.
+                    </div>
+                  </div>
+                </div>
+                <div id="Non-Prescription" class="item">
+                  <div class="left">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 15 15"
+                      fill="none"
+                    >
+                      <path
+                        d="M15 7.5C15 11.6421 11.6421 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5Z"
+                        fill=""
+                      />
+                    </svg>
+                  </div>
+                  <div class="right">
+                    <div class="title">Non-Prescription</div>
+                    <div class="text">
+                      For general use lenses, particularly designed for common
+                      prescriptions and distance vision.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="step-actions">
+                <a id="product-second-step-back-btn"  class="cancel-btn">Cancel</a>
+                <a id="product-second-step-next-btn" class="next-btn">Next</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- step 1 end -->
+
+        <!-- step 3 start -->
+        <div id="product-step-3">
+          <div class="steps-progress-container">
+            <div style="width: 100%" class="completed-steps"></div>
+            <div class="step-round-container">
+              <div class="step-round step-round-active"></div>
+              <div class="step-round step-round-active"></div>
+              <div class="step-round step-round-active"></div>
+              <div class="step-round step-round-active"></div>
+            </div>
+          </div>
+          <div class="step-title-container">
+            <div class="step-title">Usage</div>
+            <div class="step-title">Prescription</div>
+            <div class="step-title">Lenses</div>
+            <div class="step-title">Upgrades</div>
+          </div>
+          <div class="step-content-container">
+            <div class="img-content">
+              <img
+                src="./assets/images/choose-product-step-img.png"
+                alt="photo"
+              />
+            </div>
+            <div class="text-content">
+              <div class="step-title">Fill it out online</div>
+              <div class="product-step-3-header">
+                <div class="product-step-3-header-title">Prescription Name</div>
+                <div class="product-step-3-header-text">Prescription</div>
+              </div>
+              <div class="step-frame-size-container">
+                <div class="table-responsive">
+                  <table class="table">
+                    <thead>
+                      <tr>
+                        <th scope="col">OD</th>
+                        <th scope="col">SPH</th>
+                        <th scope="col">CYL</th>
+                        <th scope="col">AXIS</th>
+                        <th scope="col">PD</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Right (OD)</td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Left (OS)</td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                        <td>
+                          <select class="step-select" name="" id="">
+                            <option value="">None</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="1">+1</option>
+                            <option value="2">+2</option>
+                            <option value="3">+3</option>
+                          </select>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="step-checkbox-items">
+                <div class="step-checkbox-item">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    name=""
+                    id=""
+                  />
+                  <label for="">I have 2 PD number</label>
+                </div>
+                <div class="step-checkbox-item">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    name=""
+                    id=""
+                  />
+                  <label for="">My prescription included prism</label>
+                </div>
+                <textarea
+                  placeholder="Additional Comments"
+                  name=""
+                  id=""
+                ></textarea>
+                <div class="step-checkbox-item">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    name=""
+                    id=""
+                  />
+                  <label for="">Save your prescription for quick reuse</label>
+                </div>
+              </div>
+              <div class="step-actions">
+                <a
+                  href="./cart.html"
+                  type="submit"
+                  id="product-third-step-submit-btn"
+                  class=""
+                >
+                  Continue
+                </a>
+                <button
+                  type="submit"
+                  id="product-third-step-submit-btn"
+                  class="next-btn"
+                >
+                  Later
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- step 3 end -->
+      </form>
+    </section>
+
+    <!-- notification modal start -->
+    <div
+      class="modal fade"
+      id="notificationModal"
+      tabindex="-1"
+      aria-labelledby="notificationModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="notificationModalLabel">
+              Notification
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="notification-content">
+              <div class="notification-item unread">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+                <span class="read-indicator"></span>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+
+              <div class="notification-item">
+                <img
+                  src="./assets/images/notification-img.png"
+                  alt="Profile Image"
+                />
+                <div class="message">
+                  <p>DR. Marcus is available. Make a booking?</p>
+                  <span class="timestamp">2 seconds ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- notification modal end -->
+
+    <!-- ==== All Js Links ==== -->
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/product-steps.js"></script>
+  </body>
+</html>
